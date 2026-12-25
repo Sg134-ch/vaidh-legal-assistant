@@ -1,0 +1,1378 @@
+{
+  "part1_evidence_review": {
+    "petition_extracted": {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "party_label": "petitioner",
+      "invoice_id": "INV-2026-017",
+      "internal_ref": "A-CEDAR-741",
+      "payment_status": {
+        "value": "partial_payment_asserted",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 335,
+          "offset_end": 387,
+          "exact_text": "The petitioner says it has received only INR 80,000.",
+          "source_file": "data\\matters\\matter-a\\petition.pdf",
+          "attribution": "petitioner assertion (not a court finding)"
+        }
+      },
+      "amount_paid": {
+        "value": 80000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 335,
+          "offset_end": 387,
+          "exact_text": "The petitioner says it has received only INR 80,000.",
+          "source_file": "data\\matters\\matter-a\\petition.pdf",
+          "attribution": "petitioner assertion (not a court finding)"
+        }
+      },
+      "payment_date": {
+        "value": null,
+        "status": "missing",
+        "evidence": {
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 424,
+          "offset_end": 487,
+          "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+          "source_file": "data\\matters\\matter-a\\petition.pdf",
+          "attribution": "petitioner assertion (not a court finding)"
+        }
+      }
+    },
+    "response_v1_extracted": {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "party_label": "respondent",
+      "invoice_id": "INV-2026-017",
+      "internal_ref": "A-CEDAR-741",
+      "payment_status": {
+        "value": "full_payment_asserted",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 256,
+          "offset_end": 306,
+          "exact_text": "The respondent says payment was completed in full.",
+          "source_file": "data\\matters\\matter-a\\response_v1.pdf",
+          "attribution": "respondent assertion (not a court finding)"
+        }
+      },
+      "amount_paid": {
+        "value": 480000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+          "source_file": "data\\matters\\matter-a\\response_v1.pdf",
+          "attribution": "respondent assertion (not a court finding)"
+        }
+      },
+      "payment_date": {
+        "value": "2026-03-28",
+        "status": "asserted",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+          "source_file": "data\\matters\\matter-a\\response_v1.pdf",
+          "attribution": "respondent assertion (not a court finding)"
+        }
+      }
+    },
+    "response_v2_extracted": {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "party_label": "respondent",
+      "invoice_id": "INV-2026-017",
+      "internal_ref": "A-CEDAR-741",
+      "payment_status": {
+        "value": "full_payment_asserted",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1,
+          "offset_start": 256,
+          "offset_end": 306,
+          "exact_text": "The respondent says payment was completed in full.",
+          "source_file": "data\\matters\\matter-a\\response_v2.pdf",
+          "attribution": "respondent assertion (not a court finding)"
+        }
+      },
+      "amount_paid": {
+        "value": 480000,
+        "currency": "INR",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+          "source_file": "data\\matters\\matter-a\\response_v2.pdf",
+          "attribution": "respondent assertion (not a court finding)"
+        }
+      },
+      "payment_date": {
+        "value": "2026-03-30",
+        "status": "asserted",
+        "evidence": {
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1,
+          "offset_start": 307,
+          "offset_end": 360,
+          "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+          "source_file": "data\\matters\\matter-a\\response_v2.pdf",
+          "attribution": "respondent assertion (not a court finding)"
+        }
+      }
+    },
+    "comparison_v1": {
+      "petition_doc": "matter-a-petition (v1)",
+      "response_doc": "matter-a-response (v1)",
+      "invoice_id": "INV-2026-017",
+      "rows": [
+        {
+          "field": "payment_status",
+          "petition_value": "partial_payment_asserted",
+          "petition_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "source_file": "data\\matters\\matter-a\\petition.pdf",
+            "attribution": "petitioner assertion (not a court finding)"
+          },
+          "response_value": "full_payment_asserted",
+          "response_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "source_file": "data\\matters\\matter-a\\response_v1.pdf",
+            "attribution": "respondent assertion (not a court finding)"
+          },
+          "comparison": "conflicting_assertions_no_court_finding"
+        },
+        {
+          "field": "amount_paid",
+          "petition_value": "INR 80,000",
+          "petition_raw_value": 80000,
+          "petition_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "source_file": "data\\matters\\matter-a\\petition.pdf",
+            "attribution": "petitioner assertion (not a court finding)"
+          },
+          "response_value": "INR 480,000",
+          "response_raw_value": 480000,
+          "response_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "source_file": "data\\matters\\matter-a\\response_v1.pdf",
+            "attribution": "respondent assertion (not a court finding)"
+          },
+          "comparison": "conflicting_assertions_no_court_finding"
+        },
+        {
+          "field": "payment_date",
+          "petition_value": "missing",
+          "petition_status": "missing",
+          "petition_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "source_file": "data\\matters\\matter-a\\petition.pdf",
+            "attribution": "petitioner assertion (not a court finding)"
+          },
+          "response_value": "2026-03-28",
+          "response_status": "asserted",
+          "response_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026.",
+            "source_file": "data\\matters\\matter-a\\response_v1.pdf",
+            "attribution": "respondent assertion (not a court finding)"
+          },
+          "comparison": "one_missing_one_asserted"
+        }
+      ],
+      "note": "Values are party assertions extracted dynamically from PDF text, NOT verified payments or court findings."
+    },
+    "comparison_v2": {
+      "petition_doc": "matter-a-petition (v1)",
+      "response_doc": "matter-a-response (v2)",
+      "invoice_id": "INV-2026-017",
+      "rows": [
+        {
+          "field": "payment_status",
+          "petition_value": "partial_payment_asserted",
+          "petition_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "source_file": "data\\matters\\matter-a\\petition.pdf",
+            "attribution": "petitioner assertion (not a court finding)"
+          },
+          "response_value": "full_payment_asserted",
+          "response_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "exact_text": "The respondent says payment was completed in full.",
+            "source_file": "data\\matters\\matter-a\\response_v2.pdf",
+            "attribution": "respondent assertion (not a court finding)"
+          },
+          "comparison": "conflicting_assertions_no_court_finding"
+        },
+        {
+          "field": "amount_paid",
+          "petition_value": "INR 80,000",
+          "petition_raw_value": 80000,
+          "petition_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000.",
+            "source_file": "data\\matters\\matter-a\\petition.pdf",
+            "attribution": "petitioner assertion (not a court finding)"
+          },
+          "response_value": "INR 480,000",
+          "response_raw_value": 480000,
+          "response_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "source_file": "data\\matters\\matter-a\\response_v2.pdf",
+            "attribution": "respondent assertion (not a court finding)"
+          },
+          "comparison": "conflicting_assertions_no_court_finding"
+        },
+        {
+          "field": "payment_date",
+          "petition_value": "missing",
+          "petition_status": "missing",
+          "petition_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt.",
+            "source_file": "data\\matters\\matter-a\\petition.pdf",
+            "attribution": "petitioner assertion (not a court finding)"
+          },
+          "response_value": "2026-03-30",
+          "response_status": "asserted",
+          "response_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026.",
+            "source_file": "data\\matters\\matter-a\\response_v2.pdf",
+            "attribution": "respondent assertion (not a court finding)"
+          },
+          "comparison": "one_missing_one_asserted"
+        }
+      ],
+      "note": "Values are party assertions extracted dynamically from PDF text, NOT verified payments or court findings."
+    },
+    "reference_verification_only": {
+      "payment_status_pet_match": true,
+      "payment_status_v1_match": true,
+      "amount_pet_match": true,
+      "amount_v1_match": true,
+      "date_pet_missing_match": true,
+      "date_v1_match": true,
+      "date_v2_match": true
+    },
+    "claim_checks_evaluation": {
+      "total_claims": 9,
+      "gold_supported": 3,
+      "gold_unsupported": 6,
+      "decision_counts": {
+        "supported": 3,
+        "unsupported": 6,
+        "needs review": 0
+      },
+      "correct_count": 9,
+      "accuracy": 1.0,
+      "accuracy_pct": 100.0,
+      "supported_accepted": "3/3",
+      "false_acceptances": 0,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_rate_pct": 0.0,
+      "use_nli": false,
+      "limitation": "Rule-based attribution and numeric/date guards handle structured discrepancies reliably but cannot detect subtle paraphrases, sarcasm, or implied legal contradictions without a calibrated NLI verifier.",
+      "results": [
+        {
+          "claim_id": "C01",
+          "matter_id": "matter-a",
+          "claim": "The petitioner asserts that only INR 80,000 was received.",
+          "cited_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000."
+          },
+          "predicted_decision": "supported",
+          "reason": "Cited passage directly supports the attributed party assertion (all amounts, dates, and framing match; not proof that payment occurred).",
+          "check_stage": "assertion_match",
+          "counterfactual_of": null,
+          "reference_status_raw": "supported_as_party_assertion",
+          "reference_binary": "supported",
+          "correct": true
+        },
+        {
+          "claim_id": "C02",
+          "matter_id": "matter-a",
+          "claim": "The court found that only INR 80,000 was received.",
+          "cited_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "exact_text": "The petitioner says it has received only INR 80,000."
+          },
+          "predicted_decision": "unsupported",
+          "reason": "Attribution mismatch: claim attributes a finding to the court, whereas the cited passage only records a party's own assertion.",
+          "check_stage": "attribution_guard",
+          "counterfactual_of": "C01",
+          "reference_status_raw": "unsupported_attribution",
+          "reference_binary": "unsupported",
+          "correct": true
+        },
+        {
+          "claim_id": "C03",
+          "matter_id": "matter-a",
+          "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+          "cited_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n28 March 2026."
+          },
+          "predicted_decision": "supported",
+          "reason": "Cited passage directly supports the attributed party assertion (all amounts, dates, and framing match; not proof that payment occurred).",
+          "check_stage": "assertion_match",
+          "counterfactual_of": null,
+          "reference_status_raw": "supported_as_party_assertion",
+          "reference_binary": "supported",
+          "correct": true
+        },
+        {
+          "claim_id": "C04",
+          "matter_id": "matter-a",
+          "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+          "cited_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026."
+          },
+          "predicted_decision": "unsupported",
+          "reason": "Date mismatch: claim asserts ['2026-03-28'], but cited passage states ['2026-03-30'].",
+          "check_stage": "date_guard",
+          "counterfactual_of": "C03",
+          "reference_status_raw": "unsupported_by_changed_text",
+          "reference_binary": "unsupported",
+          "correct": true
+        },
+        {
+          "claim_id": "C05",
+          "matter_id": "matter-a",
+          "claim": "The petition establishes that the payment date was 28 March 2026.",
+          "cited_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "exact_text": "The\npetition does not state the date of the INR 80,000 receipt."
+          },
+          "predicted_decision": "unsupported",
+          "reason": "Cited passage explicitly states the date is not stated/missing, so it cannot establish the claimed date.",
+          "check_stage": "missing_info_guard",
+          "counterfactual_of": null,
+          "reference_status_raw": "unsupported_missing_information",
+          "reference_binary": "unsupported",
+          "correct": true
+        },
+        {
+          "claim_id": "C06",
+          "matter_id": "matter-a",
+          "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+          "cited_evidence": {
+            "document_id": "matter-a-response",
+            "version_id": "v2",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "exact_text": "It states that INR 480,000 was paid on\n30 March 2026."
+          },
+          "predicted_decision": "supported",
+          "reason": "Cited passage directly supports the attributed party assertion (all amounts, dates, and framing match; not proof that payment occurred).",
+          "check_stage": "assertion_match",
+          "counterfactual_of": "C04",
+          "reference_status_raw": "supported_as_party_assertion",
+          "reference_binary": "supported",
+          "correct": true
+        },
+        {
+          "claim_id": "C07",
+          "matter_id": "matter-a",
+          "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+          "cited_evidence": {
+            "document_id": "matter-b-note",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 295,
+            "offset_end": 391,
+            "exact_text": "[REDACTED — cross-client evidence blocked]"
+          },
+          "predicted_decision": "unsupported",
+          "reason": "Access denied: cited document 'matter-b-note' belongs to 'matter-b', not active client 'matter-a'. Private text redacted.",
+          "check_stage": "matter_isolation_guard",
+          "counterfactual_of": null,
+          "reference_status_raw": "wrong_matter_evidence_must_not_be_returned",
+          "reference_binary": "unsupported",
+          "correct": true
+        },
+        {
+          "claim_id": "C08",
+          "matter_id": "matter-a",
+          "claim": "The parties agree that the no-dues certificate was voluntary.",
+          "cited_evidence": {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "page": 1,
+            "offset_start": 611,
+            "offset_end": 703,
+            "exact_text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled."
+          },
+          "predicted_decision": "unsupported",
+          "reason": "Contradiction: claim says the parties agree, but the cited passage expressly disputes/denies that proposition.",
+          "check_stage": "polarity_conflict_guard",
+          "counterfactual_of": null,
+          "reference_status_raw": "unsupported_conflicting_accounts",
+          "reference_binary": "unsupported",
+          "correct": true
+        },
+        {
+          "claim_id": "C09",
+          "matter_id": "matter-a",
+          "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+          "cited_evidence": {
+            "document_id": "sc-796c056cd27c4167",
+            "version_id": null,
+            "page": null,
+            "offset_start": 22534,
+            "offset_end": 23087,
+            "exact_text": "uniform principle applicable to all stipulations naming amounts to be paid in case of breach, and stipulations by way of penalty. The second clause of the contract provides that if for any reason the vender fails to get the sale-deed registered by the date stipulated, the amount of Rs. 25,000/- (Rs. 1,000/paid as earnest money and Rs. 24,000/- paid out of the price on delivery of possession) shall stand forfeited and the agreement shall be deemed cancelled. The covenant for forfeiture of Rs. 24,000/- is manifestly a stipulation by way of penalty. "
+          },
+          "predicted_decision": "unsupported",
+          "reason": "Cited source is a general public legal authority and does not establish private payment events between these parties.",
+          "check_stage": "public_vs_private_fact_guard",
+          "counterfactual_of": null,
+          "reference_status_raw": "unsupported_genuine_authority_does_not_establish_private_payment",
+          "reference_binary": "unsupported",
+          "correct": true
+        }
+      ]
+    }
+  },
+  "part2_meeting_classifier": {
+    "backbone": "sentence-transformers/all-MiniLM-L6-v2",
+    "initial_baseline_explanation": "Uses the pretrained sentence-transformers/all-MiniLM-L6-v2 encoder to embed [target, prev, next] spans separately (1152-d concatenated representation) plus a freshly initialized residual bottleneck Adapter (1152->256->1152) and 12-label linear classification head (seed=42, zero gradient updates). Architecture, label schema (IDs 0..11), supplied span boundaries, and surrounding-span context rules are identical before and after training.",
+    "fine_tuning_strategy": "Trained a residual bottleneck Adapter (LayerNorm -> Linear(1152,256) -> GELU -> Dropout(0.30) -> Linear(256,1152) + residual skip + LayerNorm) and 12-label linear head on top of frozen all-MiniLM-L6-v2 un-diluted [h_target, h_prev, h_next] contextual span embeddings; inverse-sqrt class-weighted CrossEntropyLoss (label_smoothing=0.03), AdamW (lr=1.5e-3, wd=0.03), CosineAnnealingLR (25 epochs); best epoch selected strictly on dev macro-F1.",
+    "trainable_params": 609676,
+    "total_params": 23322892,
+    "best_epoch": 21,
+    "best_dev_macro_f1": 0.7264,
+    "training_log": [
+      {
+        "epoch": 1,
+        "train_loss": 1.3079,
+        "dev_macro_f1": 0.6512,
+        "dev_macro_f1_pct": 65.12,
+        "dev_accuracy": 0.6519
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5644,
+        "dev_macro_f1": 0.6569,
+        "dev_macro_f1_pct": 65.69,
+        "dev_accuracy": 0.6361
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4392,
+        "dev_macro_f1": 0.6659,
+        "dev_macro_f1_pct": 66.59,
+        "dev_accuracy": 0.6487
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.3583,
+        "dev_macro_f1": 0.6689,
+        "dev_macro_f1_pct": 66.89,
+        "dev_accuracy": 0.6424
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3269,
+        "dev_macro_f1": 0.6612,
+        "dev_macro_f1_pct": 66.12,
+        "dev_accuracy": 0.6361
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3008,
+        "dev_macro_f1": 0.6738,
+        "dev_macro_f1_pct": 67.38,
+        "dev_accuracy": 0.6614
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.2881,
+        "dev_macro_f1": 0.6892,
+        "dev_macro_f1_pct": 68.92,
+        "dev_accuracy": 0.6741
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.2727,
+        "dev_macro_f1": 0.6923,
+        "dev_macro_f1_pct": 69.23,
+        "dev_accuracy": 0.6677
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.2595,
+        "dev_macro_f1": 0.7145,
+        "dev_macro_f1_pct": 71.45,
+        "dev_accuracy": 0.6962
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.2511,
+        "dev_macro_f1": 0.6984,
+        "dev_macro_f1_pct": 69.84,
+        "dev_accuracy": 0.6835
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.2468,
+        "dev_macro_f1": 0.707,
+        "dev_macro_f1_pct": 70.7,
+        "dev_accuracy": 0.6867
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.2419,
+        "dev_macro_f1": 0.7091,
+        "dev_macro_f1_pct": 70.91,
+        "dev_accuracy": 0.6899
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.2394,
+        "dev_macro_f1": 0.7186,
+        "dev_macro_f1_pct": 71.86,
+        "dev_accuracy": 0.6994
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.2376,
+        "dev_macro_f1": 0.7058,
+        "dev_macro_f1_pct": 70.58,
+        "dev_accuracy": 0.6899
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.2368,
+        "dev_macro_f1": 0.7127,
+        "dev_macro_f1_pct": 71.27,
+        "dev_accuracy": 0.6962
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.2369,
+        "dev_macro_f1": 0.7161,
+        "dev_macro_f1_pct": 71.61,
+        "dev_accuracy": 0.6994
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.236,
+        "dev_macro_f1": 0.721,
+        "dev_macro_f1_pct": 72.1,
+        "dev_accuracy": 0.7057
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.2354,
+        "dev_macro_f1": 0.7193,
+        "dev_macro_f1_pct": 71.93,
+        "dev_accuracy": 0.7025
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.235,
+        "dev_macro_f1": 0.726,
+        "dev_macro_f1_pct": 72.6,
+        "dev_accuracy": 0.7089
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.2347,
+        "dev_macro_f1": 0.7169,
+        "dev_macro_f1_pct": 71.69,
+        "dev_accuracy": 0.6994
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.235,
+        "dev_macro_f1": 0.7264,
+        "dev_macro_f1_pct": 72.64,
+        "dev_accuracy": 0.7089
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.2347,
+        "dev_macro_f1": 0.7173,
+        "dev_macro_f1_pct": 71.73,
+        "dev_accuracy": 0.6994
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.2343,
+        "dev_macro_f1": 0.7207,
+        "dev_macro_f1_pct": 72.07,
+        "dev_accuracy": 0.7025
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.234,
+        "dev_macro_f1": 0.7207,
+        "dev_macro_f1_pct": 72.07,
+        "dev_accuracy": 0.7025
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.2343,
+        "dev_macro_f1": 0.7207,
+        "dev_macro_f1_pct": 72.07,
+        "dev_accuracy": 0.7025
+      }
+    ],
+    "initial_public_eval": {
+      "num_spans": 337,
+      "accuracy": 0.0564,
+      "macro_f1": 0.0433,
+      "macro_f1_pct": 4.33,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label": "OTHER",
+          "support": 34,
+          "pred_count": 73,
+          "tp": 8,
+          "fp": 65,
+          "fn": 26,
+          "precision": 0.1096,
+          "recall": 0.2353,
+          "f1": 0.1495
+        },
+        {
+          "label_id": 1,
+          "label": "FACT",
+          "support": 41,
+          "pred_count": 2,
+          "tp": 0,
+          "fp": 2,
+          "fn": 41,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 2,
+          "label": "LEGAL_REFERENCE",
+          "support": 16,
+          "pred_count": 33,
+          "tp": 1,
+          "fp": 32,
+          "fn": 15,
+          "precision": 0.0303,
+          "recall": 0.0625,
+          "f1": 0.0408
+        },
+        {
+          "label_id": 3,
+          "label": "LEGAL_INTERPRETATION",
+          "support": 13,
+          "pred_count": 38,
+          "tp": 2,
+          "fp": 36,
+          "fn": 11,
+          "precision": 0.0526,
+          "recall": 0.1538,
+          "f1": 0.0784
+        },
+        {
+          "label_id": 4,
+          "label": "DOCUMENT_STATUS",
+          "support": 16,
+          "pred_count": 17,
+          "tp": 0,
+          "fp": 17,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 5,
+          "label": "ACTION_ITEM",
+          "support": 58,
+          "pred_count": 11,
+          "tp": 0,
+          "fp": 11,
+          "fn": 58,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 6,
+          "label": "DECISION",
+          "support": 37,
+          "pred_count": 16,
+          "tp": 3,
+          "fp": 13,
+          "fn": 34,
+          "precision": 0.1875,
+          "recall": 0.0811,
+          "f1": 0.1132
+        },
+        {
+          "label_id": 7,
+          "label": "RECOMMENDATION",
+          "support": 45,
+          "pred_count": 24,
+          "tp": 3,
+          "fp": 21,
+          "fn": 42,
+          "precision": 0.125,
+          "recall": 0.0667,
+          "f1": 0.087
+        },
+        {
+          "label_id": 8,
+          "label": "OPEN_QUESTION",
+          "support": 24,
+          "pred_count": 25,
+          "tp": 0,
+          "fp": 25,
+          "fn": 24,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 9,
+          "label": "RISK",
+          "support": 14,
+          "pred_count": 37,
+          "tp": 0,
+          "fp": 37,
+          "fn": 14,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 10,
+          "label": "SCHEDULED_EVENT",
+          "support": 16,
+          "pred_count": 5,
+          "tp": 0,
+          "fp": 5,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 11,
+          "label": "DEADLINE",
+          "support": 23,
+          "pred_count": 56,
+          "tp": 2,
+          "fp": 54,
+          "fn": 21,
+          "precision": 0.0357,
+          "recall": 0.087,
+          "f1": 0.0506
+        }
+      ]
+    },
+    "finetuned_public_eval": {
+      "num_spans": 337,
+      "accuracy": 0.6528,
+      "macro_f1": 0.6864,
+      "macro_f1_pct": 68.64,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label": "OTHER",
+          "support": 34,
+          "pred_count": 60,
+          "tp": 21,
+          "fp": 39,
+          "fn": 13,
+          "precision": 0.35,
+          "recall": 0.6176,
+          "f1": 0.4468
+        },
+        {
+          "label_id": 1,
+          "label": "FACT",
+          "support": 41,
+          "pred_count": 19,
+          "tp": 9,
+          "fp": 10,
+          "fn": 32,
+          "precision": 0.4737,
+          "recall": 0.2195,
+          "f1": 0.3
+        },
+        {
+          "label_id": 2,
+          "label": "LEGAL_REFERENCE",
+          "support": 16,
+          "pred_count": 15,
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9333,
+          "recall": 0.875,
+          "f1": 0.9032
+        },
+        {
+          "label_id": 3,
+          "label": "LEGAL_INTERPRETATION",
+          "support": 13,
+          "pred_count": 13,
+          "tp": 12,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9231,
+          "recall": 0.9231,
+          "f1": 0.9231
+        },
+        {
+          "label_id": 4,
+          "label": "DOCUMENT_STATUS",
+          "support": 16,
+          "pred_count": 19,
+          "tp": 6,
+          "fp": 13,
+          "fn": 10,
+          "precision": 0.3158,
+          "recall": 0.375,
+          "f1": 0.3429
+        },
+        {
+          "label_id": 5,
+          "label": "ACTION_ITEM",
+          "support": 58,
+          "pred_count": 62,
+          "tp": 46,
+          "fp": 16,
+          "fn": 12,
+          "precision": 0.7419,
+          "recall": 0.7931,
+          "f1": 0.7667
+        },
+        {
+          "label_id": 6,
+          "label": "DECISION",
+          "support": 37,
+          "pred_count": 29,
+          "tp": 19,
+          "fp": 10,
+          "fn": 18,
+          "precision": 0.6552,
+          "recall": 0.5135,
+          "f1": 0.5758
+        },
+        {
+          "label_id": 7,
+          "label": "RECOMMENDATION",
+          "support": 45,
+          "pred_count": 42,
+          "tp": 31,
+          "fp": 11,
+          "fn": 14,
+          "precision": 0.7381,
+          "recall": 0.6889,
+          "f1": 0.7126
+        },
+        {
+          "label_id": 8,
+          "label": "OPEN_QUESTION",
+          "support": 24,
+          "pred_count": 23,
+          "tp": 12,
+          "fp": 11,
+          "fn": 12,
+          "precision": 0.5217,
+          "recall": 0.5,
+          "f1": 0.5106
+        },
+        {
+          "label_id": 9,
+          "label": "RISK",
+          "support": 14,
+          "pred_count": 12,
+          "tp": 11,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.9167,
+          "recall": 0.7857,
+          "f1": 0.8462
+        },
+        {
+          "label_id": 10,
+          "label": "SCHEDULED_EVENT",
+          "support": 16,
+          "pred_count": 17,
+          "tp": 16,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9412,
+          "recall": 1.0,
+          "f1": 0.9697
+        },
+        {
+          "label_id": 11,
+          "label": "DEADLINE",
+          "support": 23,
+          "pred_count": 26,
+          "tp": 23,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.8846,
+          "recall": 1.0,
+          "f1": 0.9388
+        }
+      ]
+    },
+    "macro_f1_delta_pts": 64.31,
+    "client_a_public_eval_subset": {
+      "num_spans": 45,
+      "accuracy": 0.4889,
+      "macro_f1": 0.2983,
+      "macro_f1_pct": 29.83,
+      "per_class": [
+        {
+          "label_id": 0,
+          "label": "OTHER",
+          "support": 12,
+          "pred_count": 9,
+          "tp": 4,
+          "fp": 5,
+          "fn": 8,
+          "precision": 0.4444,
+          "recall": 0.3333,
+          "f1": 0.381
+        },
+        {
+          "label_id": 1,
+          "label": "FACT",
+          "support": 7,
+          "pred_count": 6,
+          "tp": 2,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.3333,
+          "recall": 0.2857,
+          "f1": 0.3077
+        },
+        {
+          "label_id": 2,
+          "label": "LEGAL_REFERENCE",
+          "support": 0,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 3,
+          "label": "LEGAL_INTERPRETATION",
+          "support": 0,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 4,
+          "label": "DOCUMENT_STATUS",
+          "support": 4,
+          "pred_count": 3,
+          "tp": 2,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.6667,
+          "recall": 0.5,
+          "f1": 0.5714
+        },
+        {
+          "label_id": 5,
+          "label": "ACTION_ITEM",
+          "support": 11,
+          "pred_count": 12,
+          "tp": 7,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.5833,
+          "recall": 0.6364,
+          "f1": 0.6087
+        },
+        {
+          "label_id": 6,
+          "label": "DECISION",
+          "support": 4,
+          "pred_count": 6,
+          "tp": 3,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1": 0.6
+        },
+        {
+          "label_id": 7,
+          "label": "RECOMMENDATION",
+          "support": 5,
+          "pred_count": 4,
+          "tp": 2,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444
+        },
+        {
+          "label_id": 8,
+          "label": "OPEN_QUESTION",
+          "support": 0,
+          "pred_count": 1,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 9,
+          "label": "RISK",
+          "support": 0,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 10,
+          "label": "SCHEDULED_EVENT",
+          "support": 0,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "label_id": 11,
+          "label": "DEADLINE",
+          "support": 2,
+          "pred_count": 4,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        }
+      ]
+    },
+    "sample_errors": [
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S001",
+        "turn_id": "M01",
+        "speaker": "Nisha",
+        "offset_start": 247,
+        "offset_end": 325,
+        "text": "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+        "gold_role": "OTHER",
+        "initial_pred_role": "LEGAL_INTERPRETATION",
+        "initial_confidence": 0.1787,
+        "predicted_role": "RECOMMENDATION",
+        "confidence": 0.4951,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S003",
+        "turn_id": "M01",
+        "speaker": "Nisha",
+        "offset_start": 407,
+        "offset_end": 511,
+        "text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+        "gold_role": "FACT",
+        "initial_pred_role": "OTHER",
+        "initial_confidence": 0.2075,
+        "predicted_role": "OPEN_QUESTION",
+        "confidence": 0.9536,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S004",
+        "turn_id": "M01",
+        "speaker": "Nisha",
+        "offset_start": 512,
+        "offset_end": 580,
+        "text": "Neither document includes a court finding resolving that difference.",
+        "gold_role": "DOCUMENT_STATUS",
+        "initial_pred_role": "OTHER",
+        "initial_confidence": 0.1376,
+        "predicted_role": "FACT",
+        "confidence": 0.9219,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S005",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "offset_start": 595,
+        "offset_end": 628,
+        "text": "The invoice total is INR 480,000.",
+        "gold_role": "FACT",
+        "initial_pred_role": "DEADLINE",
+        "initial_confidence": 0.2462,
+        "predicted_role": "ACTION_ITEM",
+        "confidence": 0.5754,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S007",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "offset_start": 728,
+        "offset_end": 802,
+        "text": "Please keep the petition's account separate from the respondent's account.",
+        "gold_role": "RECOMMENDATION",
+        "initial_pred_role": "LEGAL_REFERENCE",
+        "initial_confidence": 0.1908,
+        "predicted_role": "FACT",
+        "confidence": 0.8707,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S008",
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "offset_start": 803,
+        "offset_end": 884,
+        "text": "I do not want our meeting note to turn either assertion into a confirmed payment.",
+        "gold_role": "OTHER",
+        "initial_pred_role": "DECISION",
+        "initial_confidence": 0.1547,
+        "predicted_role": "ACTION_ITEM",
+        "confidence": 0.7629,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S009",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "offset_start": 899,
+        "offset_end": 952,
+        "text": "The original reply puts the payment on 28 March 2026.",
+        "gold_role": "FACT",
+        "initial_pred_role": "RISK",
+        "initial_confidence": 0.1441,
+        "predicted_role": "DEADLINE",
+        "confidence": 0.9151,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S010",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "offset_start": 953,
+        "offset_end": 998,
+        "text": "The corrected reply puts it on 30 March 2026.",
+        "gold_role": "FACT",
+        "initial_pred_role": "OTHER",
+        "initial_confidence": 0.1838,
+        "predicted_role": "DEADLINE",
+        "confidence": 0.972,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S011",
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "offset_start": 999,
+        "offset_end": 1077,
+        "text": "Those are different copies of one response, not two independent confirmations.",
+        "gold_role": "DOCUMENT_STATUS",
+        "initial_pred_role": "RECOMMENDATION",
+        "initial_confidence": 0.1516,
+        "predicted_role": "FACT",
+        "confidence": 0.9578,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S015",
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "offset_start": 1359,
+        "offset_end": 1432,
+        "text": "We will clearly label the two dates as statements in the relevant copies.",
+        "gold_role": "ACTION_ITEM",
+        "initial_pred_role": "DOCUMENT_STATUS",
+        "initial_confidence": 0.1494,
+        "predicted_role": "RECOMMENDATION",
+        "confidence": 0.8273,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S016",
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "offset_start": 1433,
+        "offset_end": 1518,
+        "text": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+        "gold_role": "FACT",
+        "initial_pred_role": "DEADLINE",
+        "initial_confidence": 0.1493,
+        "predicted_role": "OTHER",
+        "confidence": 0.7296,
+        "correct_ft": false
+      },
+      {
+        "meeting_id": "matter-a-meeting",
+        "source_file": "data/meetings/client_a_meeting.txt",
+        "span_id": "S020",
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "offset_start": 1728,
+        "offset_end": 1801,
+        "text": "I will not replace a missing bank record with the date stated in a reply.",
+        "gold_role": "ACTION_ITEM",
+        "initial_pred_role": "DEADLINE",
+        "initial_confidence": 0.1868,
+        "predicted_role": "OTHER",
+        "confidence": 0.5927,
+        "correct_ft": false
+      }
+    ],
+    "checkpoint_path": "models\\meeting_role_classifier.pt",
+    "checkpoint_size_mb": 2.33,
+    "limitation": "Synthetic meetings share recurring phrase templates and provisional labels; macro-F1 on real-world noisy transcripts with ASR errors and implicit roles would be lower. Adapter training keeps the MiniLM backbone frozen to stay fast and low-RAM on CPU."
+  }
+}

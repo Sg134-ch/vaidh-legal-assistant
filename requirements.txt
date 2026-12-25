@@ -1,0 +1,16 @@
+streamlit>=1.40.0
+plotly>=5.20.0
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
+torch>=2.2.0
+transformers>=4.40.0
+sentence-transformers>=3.0.0
+networkx>=3.2
+pymupdf>=1.24.0
+psutil>=6.0.0
+pytest>=8.0.0
+reportlab>=4.0.0
+# Optional Hindi OCR fallback (when Windows WinRT hi-IN pack is not installed)
+easyocr>=1.7.0

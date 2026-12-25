@@ -1,0 +1,18 @@
+{
+  "source_records": 244,
+  "source_words": 1000000,
+  "total_chunks": 7193,
+  "bm25_vocab_size": 22610,
+  "bm25_build_seconds": 2.34,
+  "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dense_embedding_dim": 384,
+  "dense_build_seconds": 521.99,
+  "dense_f32_mb": 10.54,
+  "dense_f16_mb": 5.27,
+  "hybrid_fusion": "Reciprocal Rank Fusion (k=60)",
+  "eval_matching_rule": {
+    "top_k": 5,
+    "document_level": "Exact document_id match; deduplicate preserving rank order before top-5.",
+    "passage_level": "Same document_id and text_sha256 with >= 25% of reference span chars overlapped; count each reference once."
+  }
+}

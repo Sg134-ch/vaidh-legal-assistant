@@ -1,0 +1,1207 @@
+{
+  "available_winrt_ocr_languages": [
+    "en-GB",
+    "en-US"
+  ],
+  "public_pdf_pages": [
+    {
+      "document_id": "statute-contract-extract-source",
+      "version_id": "download-snapshot",
+      "scope": "shared_public_law",
+      "matter_id": null,
+      "file_path": "data/raw_pdfs/statute-contract_source_en.pdf",
+      "file_name": "statute-contract_source_en.pdf",
+      "file_sha256": "85a7a066098255c93001d678aeaf483f91d3080918363c03b78d40c3eeb8b386",
+      "file_size_bytes": 712769,
+      "page": 31,
+      "total_pages": 53,
+      "language": "en",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/statute-contract-extract-source_download-snapshot_p31.png",
+      "method_used": "native",
+      "native_corruption_check": {
+        "corrupted": false,
+        "empty": false,
+        "reasons": [],
+        "ligature_count": 0,
+        "score": 0.0
+      },
+      "ocr_info": null,
+      "raw_native_text": "31 \n \n(n)A contracts to pay a sum of money to B on a day specified. A does not pay the money on that day, B, in consequence of \nnot receiving the money on that day, is unable to pay his debts, and is totally ruined. A is not liable to make good to B anything \nexcept the principal sum he contracted to pay, together with interest up to the day of payment. \n(o)A contracts to deliver 50 maunds of saltpetre to B on the first of January, at a certain price. B afterwards, before the first \nof January, contracts to sell the saltpetre to C at a price higher than the market price of the first of January. A breaks his promise.  \nIn estimating the compensation payable by A to B, the market price of the first of January, and not the profit which would \nhave arisen to B from the sale to C, is to be taken into account. \n(p)A contracts to sell and deliver 500 bales of cotton to B on a fixed day. A knows nothing of B’s mode of conducting his \nbusiness. A breaks his promise, and B, having no cotton, is obliged to close his mill. A is not responsible to B for the loss caused \nto B by the closing of the mill. \n(q)A contracts to sell and deliver to B, on the first of January, certain cloth which B intends to manufacture into caps of a \nparticular kind, for which there is no demand, except at that season. The cloth is not delivered till after the appointed time, and \ntoo late to be used that year in making caps. B is entitled to receive from A, by way of compensation, the difference between the \ncontract price of the cloth and its market price at the time of delivery, but not the profits which he expected to obtain by making \ncaps, nor the expenses which he has been put to in making preparation for the manufacture. \n(r)A, a ship-owner, contracts with B to convey him from Calcutta to Sydney in A’s ship, sailing on the first of January, and \nB pays to A, by way of deposit, one-half of his passage-money. The ship does not sail on the first of January, and B, after being \nin consequence detained in Calcutta for some time and thereby put to some expense, proceeds to Sydney in another vessel, and, \nin consequence, arriving too late in Sydney, loses a sum of money. A is liable to repay to B his deposit, with interest, and the \nexpense to which he is put by his detention in Calcutta, and the excess, if any, of the passage-money paid for the second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanation.—A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.—When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A contracts with B to pay B Rs. 1,000, if he fails to pay B Rs. 500 on a given day. A fails to pay B Rs. 500 on that day. B \nis entitled to recover from A such compensation, not exceeding Rs. 1,000, as the Court considers reasonable. \n(b)A contracts with B that, if Apractises as a surgeon within Calcutta, he will pay B Rs. 5,000. A practises as a surgeon in \nCalcutta. B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable. \n(c)A gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his \nrecognizance. He is liable to pay the whole penalty. \n                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincial Government”. \nIndiaCode\n",
+      "raw_extracted_text": "31 \n \n(n)A contracts to pay a sum of money to B on a day specified. A does not pay the money on that day, B, in consequence of \nnot receiving the money on that day, is unable to pay his debts, and is totally ruined. A is not liable to make good to B anything \nexcept the principal sum he contracted to pay, together with interest up to the day of payment. \n(o)A contracts to deliver 50 maunds of saltpetre to B on the first of January, at a certain price. B afterwards, before the first \nof January, contracts to sell the saltpetre to C at a price higher than the market price of the first of January. A breaks his promise.  \nIn estimating the compensation payable by A to B, the market price of the first of January, and not the profit which would \nhave arisen to B from the sale to C, is to be taken into account. \n(p)A contracts to sell and deliver 500 bales of cotton to B on a fixed day. A knows nothing of B’s mode of conducting his \nbusiness. A breaks his promise, and B, having no cotton, is obliged to close his mill. A is not responsible to B for the loss caused \nto B by the closing of the mill. \n(q)A contracts to sell and deliver to B, on the first of January, certain cloth which B intends to manufacture into caps of a \nparticular kind, for which there is no demand, except at that season. The cloth is not delivered till after the appointed time, and \ntoo late to be used that year in making caps. B is entitled to receive from A, by way of compensation, the difference between the \ncontract price of the cloth and its market price at the time of delivery, but not the profits which he expected to obtain by making \ncaps, nor the expenses which he has been put to in making preparation for the manufacture. \n(r)A, a ship-owner, contracts with B to convey him from Calcutta to Sydney in A’s ship, sailing on the first of January, and \nB pays to A, by way of deposit, one-half of his passage-money. The ship does not sail on the first of January, and B, after being \nin consequence detained in Calcutta for some time and thereby put to some expense, proceeds to Sydney in another vessel, and, \nin consequence, arriving too late in Sydney, loses a sum of money. A is liable to repay to B his deposit, with interest, and the \nexpense to which he is put by his detention in Calcutta, and the excess, if any, of the passage-money paid for the second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanation.—A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.—When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A contracts with B to pay B Rs. 1,000, if he fails to pay B Rs. 500 on a given day. A fails to pay B Rs. 500 on that day. B \nis entitled to recover from A such compensation, not exceeding Rs. 1,000, as the Court considers reasonable. \n(b)A contracts with B that, if Apractises as a surgeon within Calcutta, he will pay B Rs. 5,000. A practises as a surgeon in \nCalcutta. B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable. \n(c)A gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his \nrecognizance. He is liable to pay the whole penalty. \n                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincial Government”. \nIndiaCode\n",
+      "normalized_text": "31 \n \n(n)A contracts to pay a sum of money to B on a day specified. A does not pay the money on that day, B, in consequence of \nnot receiving the money on that day, is unable to pay his debts, and is totally ruined. A is not liable to make good to B anything \nexcept the principal sum he contracted to pay, together with interest up to the day of payment. \n(o)A contracts to deliver 50 maunds of saltpetre to B on the first of January, at a certain price. B afterwards, before the first \nof January, contracts to sell the saltpetre to C at a price higher than the market price of the first of January. A breaks his promise.  \nIn estimating the compensation payable by A to B, the market price of the first of January, and not the profit which would \nhave arisen to B from the sale to C, is to be taken into account. \n(p)A contracts to sell and deliver 500 bales of cotton to B on a fixed day. A knows nothing of B’s mode of conducting his \nbusiness. A breaks his promise, and B, having no cotton, is obliged to close his mill. A is not responsible to B for the loss caused \nto B by the closing of the mill. \n(q)A contracts to sell and deliver to B, on the first of January, certain cloth which B intends to manufacture into caps of a \nparticular kind, for which there is no demand, except at that season. The cloth is not delivered till after the appointed time, and \ntoo late to be used that year in making caps. B is entitled to receive from A, by way of compensation, the difference between the \ncontract price of the cloth and its market price at the time of delivery, but not the profits which he expected to obtain by making \ncaps, nor the expenses which he has been put to in making preparation for the manufacture. \n(r)A, a ship-owner, contracts with B to convey him from Calcutta to Sydney in A’s ship, sailing on the first of January, and \nB pays to A, by way of deposit, one-half of his passage-money. The ship does not sail on the first of January, and B, after being \nin consequence detained in Calcutta for some time and thereby put to some expense, proceeds to Sydney in another vessel, and, \nin consequence, arriving too late in Sydney, loses a sum of money. A is liable to repay to B his deposit, with interest, and the \nexpense to which he is put by his detention in Calcutta, and the excess, if any, of the passage-money paid for the second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanation.—A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.—When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A contracts with B to pay B Rs. 1,000, if he fails to pay B Rs. 500 on a given day. A fails to pay B Rs. 500 on that day. B \nis entitled to recover from A such compensation, not exceeding Rs. 1,000, as the Court considers reasonable. \n(b)A contracts with B that, if Apractises as a surgeon within Calcutta, he will pay B Rs. 5,000. A practises as a surgeon in \nCalcutta. B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable. \n(c)A gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his \nrecognizance. He is liable to pay the whole penalty. \n                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincial Government”. \nIndiaCode\n",
+      "text_sha256": "a6324f769d3082fe2701c49be980da97aad31b0836986a95252f266f84b04870",
+      "char_count": 4671,
+      "word_count": 847,
+      "negation_count": 16,
+      "entities": [
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 1,000",
+          "offset_start": 3812,
+          "offset_end": 3821,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 500",
+          "offset_start": 3844,
+          "offset_end": 3851,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 500",
+          "offset_start": 3885,
+          "offset_end": 3892,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 1,000",
+          "offset_start": 3972,
+          "offset_end": 3981,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 5,000",
+          "offset_start": 4105,
+          "offset_end": 4114,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 5,000",
+          "offset_start": 4205,
+          "offset_end": 4214,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "AMOUNT",
+          "text": "Rs. 500",
+          "offset_start": 4306,
+          "offset_end": 4313,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "LAW_REF",
+          "text": "s. 4",
+          "offset_start": 4508,
+          "offset_end": 4512,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        },
+        {
+          "label": "LAW_REF",
+          "text": "s. 74",
+          "offset_start": 4541,
+          "offset_end": 4546,
+          "document_id": "statute-contract-extract-source",
+          "version_id": "download-snapshot",
+          "page": 31
+        }
+      ],
+      "rel_path": "data/raw_pdfs/statute-contract_source_en.pdf"
+    },
+    {
+      "document_id": "statute-contract-source-hi",
+      "version_id": "download-snapshot",
+      "scope": "shared_public_law",
+      "matter_id": null,
+      "file_path": "data/raw_pdfs/statute_contract_source_hi.pdf",
+      "file_name": "statute_contract_source_hi.pdf",
+      "file_sha256": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+      "file_size_bytes": 1844543,
+      "page": 2,
+      "total_pages": 41,
+      "language": "hi",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/statute-contract-source-hi_download-snapshot_p2.png",
+      "method_used": "ocr_fallback (easyocr (hi,en))",
+      "native_corruption_check": {
+        "corrupted": true,
+        "empty": false,
+        "reasons": [
+          "broken_devanagari_matra_order:39/591_words(6.6%)",
+          "broken_conjunct_spacing:69",
+          "misplaced_short_i_matra:20"
+        ],
+        "ligature_count": 0,
+        "score": 0.85
+      },
+      "ocr_info": {
+        "ok": true,
+        "engine": "easyocr (hi,en)",
+        "language_requested": "hi",
+        "text": "2\nवह करार जो विधितः प्रवर्तनीय न हो, शून्य कहलाता है;\nवह करार, जो विधितः प्रवर्तनीय हो, संविदा है;\n(झ) वह करार, जो उसके पक्षकारों\nमें से एक या अधिक के विकल्प पर तो विधि द्वारा प्रवर्तनीय हो, किंतु अन्य\nपक्षकार या पक्षकारों के विकल्प पर नहीं, शून्यकरणीय संविदा हैः\n(ञ) जो संविदा विधितः प्रवर्तनीय नहीं रह जाती वह तब शून्य हो जाती है जब वह प्रवर्तनीय नहीं रह जाती |\nअथ्याय 1\nप्रस्थापनाओं की संसूचना, प्रतिग्रहण और प्रतिसंहरण के विषय में\n३. प्रस्थापनाओं की\nसंसूचना, प्रतिग्रहण और प्रतिसंहरण\nप्रस्थापनाओं\nसंसूचना,   प्रस्थापनाओं\nका\nप्रतिग्रहण और\nप्रस्थापनाओं तथा प्रतिग्रहणों का प्रतिसंहरण क्रमशः प्रस्थापना करने वाले, प्रतिग्रहण करने वाले या प्रतिसंहरण करने वाले पक्षकार के\nकिसी ऐसे कार्य या लोप से हुआ समझा जाता है, जिसके द्वारा वह ऐसी प्रस्थापना, प्रतिग्रहण या प्रतिसंहरण को संसूचित करने का\nआशय रखता हो, या जो उसे संसूचित करने का प्रयास रखता हो|\n४. संसूचना कब संपूर्ण हो जाती है\nप्रस्थापना को संसूचना तब संपूर्ण हो जाती है जब प्रस्थापना उस व्यक्ति के ज्ञान में आ\nजाती है जिसे वह की गई है |\nप्रतिग्रहण की संसूचना -\nप्रस्थापक के विरुद्ध तब संपूर्ण हो जाती है जब वह उसके प्रति इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि\nवह\nप्रतिगृहीता की शक्ति के बाहर हो जाए;\nप्रतिगृहीता के विरुद्ध तब संपूर्ण हो जाती है जब वह प्रस्थापक के ज्ञान में आती है |\nप्रतिसंहरण की संसूचना -\n^०\nउसे करने वाले व्यक्ति के विरुद्ध तब संपूर्ण हो जाती है, जब वह उस व्यक्ति के प्रति, जिससे प्रतिसंहरण किया गया\nहो, इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि वह उस व्यक्ति की शक्ति के बाहर हो जाए, जो उसे करता है |\nउस व्यक्ति के विरुद्ध, जिससे प्रतिसंहरण किया गया है॰ तब संपूर्ण हो जाती है, जब वह उसके ज्ञान में आती है|\nदृष्टांत\nअमुक कीमत पर ख को गृह बेचने की पत्र द्वारा प्रस्थापना करता है\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख को पत्र प्राप्त होता है|\nक की प्रस्थापना का ख डाक से भेजे गए पत्र को प्रतिग्रहण करता है\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख से पत्र प्राप्त होता है\nप्रतिग्रहण की संसूचना\nक के विरुद्ध तब संपूर्ण हो जाती है जब पत्र डाक में डाल दिया जाता हैः\nख के विरुद्ध तब संपूर्ण हो जाती है जब क को पत्र प्राप्त होता है|\n(ग) क अपनी प्रस्थापना का प्रतिसंहरण तार द्वारा करता है|\nक के विरुद्ध प्रतिसंहरण तब संपूर्ण हो जाता है जब तार प्रेषित किया जाता है| ख के विरुद्ध प्रतिसंहरण तब संपूर्ण\nहो जाता है जब ख को तार प्राप्त होता है |\nख अपने\nप्रतिग्रहण का प्रतिसंहरण तार द्वारा करता है| ख॰का प्रतिसंहरण ख के विरुद्ध तब संपूर्ण हो जाता है जब\nतार\nप्रेषित किया जाता है और क के विरुद्ध तब, जब तार उसके पास पहुंचता है|\n5.\nप्रस्थापनाओं और प्रतिग्रहणों का प्रतिसंहरण\nकोई भी प्रस्थापना उसके प्रतिग्रहण की संसूचना प्रस्थापक के विरुद्ध संपूर्ण\nहो जाने से पूर्व किसी भी समय प्रतिसंहृत की जा सकेगी ,\nउसके पश्चात् नहीं\nकोई भी प्रतिग्रहण उस प्रतिग्रहण की संसूचना, प्रतिगृहीता के विरुद्ध संपूर्ण हो जाने से पूर्व किसी भी समय प्रतिसंहृत किया\nजा सकेगा ,\nउसके पश्चात् नहीं |\nदृष्टांत\nकिन्तु\nकिन्तु",
+        "error": null,
+        "winrt_fallback_note": "No local OCR language pack installed for 'hi' (hi-IN). Available: ['en-GB', 'en-US']. Install Windows 'hi-IN' OCR pack or Tesseract 'hin'."
+      },
+      "raw_native_text": " \n2 \n(छ) िह करार जो विवित: प्रितणिीय ि हो, िून् य कहलाता है;   \n(ज) िह करार, जो विवित: प्रितणिीय हो, संविदा है;   \n(झ) िह करार, जो उसके पिकारों में से एक या अविक के विकल् प पर तो विवि द्वारा प्रितणिीय हो, ककंतु अन् य \nपिकार या पिकारों के विकल् प पर िहीं, िून् यकरर्ीय संविदा है;   \n(ञ) जो संविदा विवित: प्रितणिीय िहीं रह जाती िह तब िून् य हो जाती है जब िह प्रितणिीय िहीं रह जाती ।   \nअध् याय 1 \nप्रस् थापिाओं की संसूचिा, प्रवतग्रहर् और प्रवतसंहरर् के वििय में \n3. प्रस् थापिाओं की संसूचिा, प्रवतग्रहर् और प्रवतसंहरर्––प्रस् थापिाओं की संसूचिा, प्रस् थापिाओं का प्रवतग्रहर् और \nप्रस् थापिाओं तथा प्रवतग्रहर्ों का प्रवतसंहरर् क्रमि: प्रस् थापिा करिे िाले, प्रवतग्रहर् करिे िाले या प्रवतसंहरर् करिे िाले पिकार के \nककसी ऐसे कायण या लोप से हुआ समझा जाता है, वजसके द्वारा िह ऐसी प्रस् थापिा, प्रवतग्रहर् या प्रवतसंहरर् को संसूवचत करिे का \nआिय रिता हो, या जो उसे संसूवचत करिे का प्रयास रिता हो ।  \n4. संसूचिा कब संपूर्ण हो जाती है––प्रस् थापिा की संसूचिा तब संपूर्ण हो जाती है जब प्रस् थापिा उस व् यवक् त के ज्ञाि में आ \nजाती है वजसे िह की गई है ।   \nप्रवतग्रहर् की संसूचिा––   \nप्रस् थापक के विरुद्ध तब संपूर्ण हो जाती है जब िह उसके प्रवत इस प्रकार पारेिर् के अिुक्रम में कर दी जाती है कक \nिह प्रवतगृहीता की िवक् त के बाहर हो जाए;  \n प्रवतगृहीता के विरुद्ध तब संपूर्ण हो जाती है जब िह प्रस् थापक के ज्ञाि में आती है ।  \nप्रवतसंहरर् की संसूचिा––   \nउसे करिे िाले व् यवक् त के विरुद्ध तब संपूर्ण हो जाती है, जब िह उस व् यवक् त के प्रवत, वजससे प्रवतसंहरर् ककया गया \nहो, इस प्रकार पारेिर् के अिुक्रम में कर दी जाती है कक िह उस व् यवक् त की िवक् त के बाहर हो जाए, जो उसे करता है ।  \nउस व् यवक् त के विरुद्ध, वजससे प्रवतसंहरर् ककया गया है, तब संपूर्ण हो जाती है, जब िह उसके ज्ञाि में आती है ।  \nदृष् टांत \n(क) अमुक कीमत पर ि को गृह बेचिे की पत्र द्वारा प्रस् थापिा करता है ।  \nप्रस् थापिा की संसूचिा तब संपूर्ण हो जाती है जब ि को पत्र प्राप् त होता है । \n(ि) क की प्रस् थापिा का ि डाक से भेजे गए पत्र को प्रवतग्रहर् करता है ।  \nप्रस् थापिा की संसूचिा तब संपूर्ण हो जाती है जब ि से पत्र प्राप् त होता है ।  \nप्रवतग्रहर् की संसूचिा––   \nक के विरुद्ध तब संपूर्ण हो जाती है जब पत्र डाक में डाल कदया जाता है;  \nि के विरुद्ध तब संपूर्ण हो जाती है जब क को पत्र प्राप् त होता है ।  \n(ग) क अपिी प्रस् थापिा का प्रवतसंहरर् तार द्वारा करता है ।    \nक के विरुद्ध प्रवतसंहरर् तब संपूर्ण हो जाता है जब तार प्रेवित ककया जाता है । ि के विरुद्ध प्रवतसंहरर् तब संपूर्ण \nहो जाता है जब ि को तार प्राप् त होता है ।  \nि अपिे प्रवतग्रहर् का प्रवतसंहरर् तार द्वारा करता है । ि का प्रवतसंहरर् ि के विरुद्ध तब संपूर्ण हो जाता है जब \nतार प्रेवित ककया जाता है और क के विरुद्ध तब, जब तार उसके पास पहुंचता है ।   \n5. प्रस् थापिाओं और प्रवतग्रहर्ों का प्रवतसंहरर्––कोई भी प्रस् थापिा उसके प्रवतग्रहर् की संसूचिा प्रस् थापक के विरुद्ध संपूर्ण \nहो जािे से पूिण ककसी भी समय प्रवतसंहृत की जा सकेगी, ककन् तु उसके पश् चात िहीं ।  \nकोई भी प्रवतग्रहर् उस प्रवतग्रहर् की संसूचिा, प्रवतगृहीता के विरुद्ध संपूर्ण हो जािे से पूिण ककसी भी समय प्रवतसंहृत ककया \nजा सकेगा, ककन् तु उसके पश् चात िहीं ।  \n \nदृष् टांत \nIndiaCode\n",
+      "raw_extracted_text": "2\nवह करार जो विधितः प्रवर्तनीय न हो, शून्य कहलाता है;\nवह करार, जो विधितः प्रवर्तनीय हो, संविदा है;\n(झ) वह करार, जो उसके पक्षकारों\nमें से एक या अधिक के विकल्प पर तो विधि द्वारा प्रवर्तनीय हो, किंतु अन्य\nपक्षकार या पक्षकारों के विकल्प पर नहीं, शून्यकरणीय संविदा हैः\n(ञ) जो संविदा विधितः प्रवर्तनीय नहीं रह जाती वह तब शून्य हो जाती है जब वह प्रवर्तनीय नहीं रह जाती |\nअथ्याय 1\nप्रस्थापनाओं की संसूचना, प्रतिग्रहण और प्रतिसंहरण के विषय में\n३. प्रस्थापनाओं की\nसंसूचना, प्रतिग्रहण और प्रतिसंहरण\nप्रस्थापनाओं\nसंसूचना,   प्रस्थापनाओं\nका\nप्रतिग्रहण और\nप्रस्थापनाओं तथा प्रतिग्रहणों का प्रतिसंहरण क्रमशः प्रस्थापना करने वाले, प्रतिग्रहण करने वाले या प्रतिसंहरण करने वाले पक्षकार के\nकिसी ऐसे कार्य या लोप से हुआ समझा जाता है, जिसके द्वारा वह ऐसी प्रस्थापना, प्रतिग्रहण या प्रतिसंहरण को संसूचित करने का\nआशय रखता हो, या जो उसे संसूचित करने का प्रयास रखता हो|\n४. संसूचना कब संपूर्ण हो जाती है\nप्रस्थापना को संसूचना तब संपूर्ण हो जाती है जब प्रस्थापना उस व्यक्ति के ज्ञान में आ\nजाती है जिसे वह की गई है |\nप्रतिग्रहण की संसूचना -\nप्रस्थापक के विरुद्ध तब संपूर्ण हो जाती है जब वह उसके प्रति इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि\nवह\nप्रतिगृहीता की शक्ति के बाहर हो जाए;\nप्रतिगृहीता के विरुद्ध तब संपूर्ण हो जाती है जब वह प्रस्थापक के ज्ञान में आती है |\nप्रतिसंहरण की संसूचना -\n^०\nउसे करने वाले व्यक्ति के विरुद्ध तब संपूर्ण हो जाती है, जब वह उस व्यक्ति के प्रति, जिससे प्रतिसंहरण किया गया\nहो, इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि वह उस व्यक्ति की शक्ति के बाहर हो जाए, जो उसे करता है |\nउस व्यक्ति के विरुद्ध, जिससे प्रतिसंहरण किया गया है॰ तब संपूर्ण हो जाती है, जब वह उसके ज्ञान में आती है|\nदृष्टांत\nअमुक कीमत पर ख को गृह बेचने की पत्र द्वारा प्रस्थापना करता है\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख को पत्र प्राप्त होता है|\nक की प्रस्थापना का ख डाक से भेजे गए पत्र को प्रतिग्रहण करता है\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख से पत्र प्राप्त होता है\nप्रतिग्रहण की संसूचना\nक के विरुद्ध तब संपूर्ण हो जाती है जब पत्र डाक में डाल दिया जाता हैः\nख के विरुद्ध तब संपूर्ण हो जाती है जब क को पत्र प्राप्त होता है|\n(ग) क अपनी प्रस्थापना का प्रतिसंहरण तार द्वारा करता है|\nक के विरुद्ध प्रतिसंहरण तब संपूर्ण हो जाता है जब तार प्रेषित किया जाता है| ख के विरुद्ध प्रतिसंहरण तब संपूर्ण\nहो जाता है जब ख को तार प्राप्त होता है |\nख अपने\nप्रतिग्रहण का प्रतिसंहरण तार द्वारा करता है| ख॰का प्रतिसंहरण ख के विरुद्ध तब संपूर्ण हो जाता है जब\nतार\nप्रेषित किया जाता है और क के विरुद्ध तब, जब तार उसके पास पहुंचता है|\n5.\nप्रस्थापनाओं और प्रतिग्रहणों का प्रतिसंहरण\nकोई भी प्रस्थापना उसके प्रतिग्रहण की संसूचना प्रस्थापक के विरुद्ध संपूर्ण\nहो जाने से पूर्व किसी भी समय प्रतिसंहृत की जा सकेगी ,\nउसके पश्चात् नहीं\nकोई भी प्रतिग्रहण उस प्रतिग्रहण की संसूचना, प्रतिगृहीता के विरुद्ध संपूर्ण हो जाने से पूर्व किसी भी समय प्रतिसंहृत किया\nजा सकेगा ,\nउसके पश्चात् नहीं |\nदृष्टांत\nकिन्तु\nकिन्तु",
+      "normalized_text": "2\nवह करार जो विधितः प्रवर्तनीय न हो, शून्य कहलाता है;\nवह करार, जो विधितः प्रवर्तनीय हो, संविदा है;\n(झ) वह करार, जो उसके पक्षकारों\nमें से एक या अधिक के विकल्प पर तो विधि द्वारा प्रवर्तनीय हो, किंतु अन्य\nपक्षकार या पक्षकारों के विकल्प पर नहीं, शून्यकरणीय संविदा हैः\n(ञ) जो संविदा विधितः प्रवर्तनीय नहीं रह जाती वह तब शून्य हो जाती है जब वह प्रवर्तनीय नहीं रह जाती |\nअथ्याय 1\nप्रस्थापनाओं की संसूचना, प्रतिग्रहण और प्रतिसंहरण के विषय में\n३. प्रस्थापनाओं की\nसंसूचना, प्रतिग्रहण और प्रतिसंहरण\nप्रस्थापनाओं\nसंसूचना,   प्रस्थापनाओं\nका\nप्रतिग्रहण और\nप्रस्थापनाओं तथा प्रतिग्रहणों का प्रतिसंहरण क्रमशः प्रस्थापना करने वाले, प्रतिग्रहण करने वाले या प्रतिसंहरण करने वाले पक्षकार के\nकिसी ऐसे कार्य या लोप से हुआ समझा जाता है, जिसके द्वारा वह ऐसी प्रस्थापना, प्रतिग्रहण या प्रतिसंहरण को संसूचित करने का\nआशय रखता हो, या जो उसे संसूचित करने का प्रयास रखता हो|\n४. संसूचना कब संपूर्ण हो जाती है\nप्रस्थापना को संसूचना तब संपूर्ण हो जाती है जब प्रस्थापना उस व्यक्ति के ज्ञान में आ\nजाती है जिसे वह की गई है |\nप्रतिग्रहण की संसूचना -\nप्रस्थापक के विरुद्ध तब संपूर्ण हो जाती है जब वह उसके प्रति इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि\nवह\nप्रतिगृहीता की शक्ति के बाहर हो जाए;\nप्रतिगृहीता के विरुद्ध तब संपूर्ण हो जाती है जब वह प्रस्थापक के ज्ञान में आती है |\nप्रतिसंहरण की संसूचना -\n^०\nउसे करने वाले व्यक्ति के विरुद्ध तब संपूर्ण हो जाती है, जब वह उस व्यक्ति के प्रति, जिससे प्रतिसंहरण किया गया\nहो, इस प्रकार पारेषण के अनुक्रम में कर दी जाती है कि वह उस व्यक्ति की शक्ति के बाहर हो जाए, जो उसे करता है |\nउस व्यक्ति के विरुद्ध, जिससे प्रतिसंहरण किया गया है॰ तब संपूर्ण हो जाती है, जब वह उसके ज्ञान में आती है|\nदृष्टांत\nअमुक कीमत पर ख को गृह बेचने की पत्र द्वारा प्रस्थापना करता है\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख को पत्र प्राप्त होता है|\nक की प्रस्थापना का ख डाक से भेजे गए पत्र को प्रतिग्रहण करता है\nप्रस्थापना की संसूचना तब संपूर्ण हो जाती है जब ख से पत्र प्राप्त होता है\nप्रतिग्रहण की संसूचना\nक के विरुद्ध तब संपूर्ण हो जाती है जब पत्र डाक में डाल दिया जाता हैः\nख के विरुद्ध तब संपूर्ण हो जाती है जब क को पत्र प्राप्त होता है|\n(ग) क अपनी प्रस्थापना का प्रतिसंहरण तार द्वारा करता है|\nक के विरुद्ध प्रतिसंहरण तब संपूर्ण हो जाता है जब तार प्रेषित किया जाता है| ख के विरुद्ध प्रतिसंहरण तब संपूर्ण\nहो जाता है जब ख को तार प्राप्त होता है |\nख अपने\nप्रतिग्रहण का प्रतिसंहरण तार द्वारा करता है| ख॰का प्रतिसंहरण ख के विरुद्ध तब संपूर्ण हो जाता है जब\nतार\nप्रेषित किया जाता है और क के विरुद्ध तब, जब तार उसके पास पहुंचता है|\n5.\nप्रस्थापनाओं और प्रतिग्रहणों का प्रतिसंहरण\nकोई भी प्रस्थापना उसके प्रतिग्रहण की संसूचना प्रस्थापक के विरुद्ध संपूर्ण\nहो जाने से पूर्व किसी भी समय प्रतिसंहृत की जा सकेगी ,\nउसके पश्चात् नहीं\nकोई भी प्रतिग्रहण उस प्रतिग्रहण की संसूचना, प्रतिगृहीता के विरुद्ध संपूर्ण हो जाने से पूर्व किसी भी समय प्रतिसंहृत किया\nजा सकेगा ,\nउसके पश्चात् नहीं |\nदृष्टांत\nकिन्तु\nकिन्तु",
+      "text_sha256": "5ed8feae0208f840d461f42e8b067a67f7138703f0cf89b47a048b068f8ebd77",
+      "char_count": 2783,
+      "word_count": 535,
+      "negation_count": 5,
+      "entities": [],
+      "rel_path": "data/raw_pdfs/statute_contract_source_hi.pdf"
+    },
+    {
+      "document_id": "controlled-ocr-en",
+      "version_id": "v1",
+      "scope": "shared_public_law",
+      "matter_id": null,
+      "file_path": "data/raw_pdfs/controlled_ocr_en_scan.pdf",
+      "file_name": "controlled_ocr_en_scan.pdf",
+      "file_sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+      "file_size_bytes": 55378,
+      "page": 1,
+      "total_pages": 1,
+      "language": "en",
+      "image_count_on_page": 1,
+      "rendered_image_path": "artifacts/rendered_pages/controlled-ocr-en_v1_p1.png",
+      "method_used": "windows_winrt_ocr (en-US)",
+      "native_corruption_check": {
+        "corrupted": true,
+        "empty": true,
+        "reasons": [
+          "no_selectable_text_layer"
+        ],
+        "score": 1.0
+      },
+      "ocr_info": {
+        "ok": true,
+        "engine": "windows_winrt_ocr (en-US)",
+        "language_requested": "en-US",
+        "available_languages": [
+          "en-GB",
+          "en-US"
+        ],
+        "text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage.",
+        "error": null
+      },
+      "raw_native_text": "",
+      "raw_extracted_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage.",
+      "normalized_text": "SYNTHETIC OCR EXERCISE\nThis is a controlled assessment page, not a court record.\nInvoice reference: OCR-2026-004. Total invoice amount: INR 480,000.\nThe amount received was INR 80,000. The invoice has NOT been fully paid.\nThe payment date is not recorded. Preserve the negation and the amounts when cleaning this\npage.",
+      "text_sha256": "4bf46c4801719a5c84d9481d964ac7b39e26bf59e525802291962241f2df5c8a",
+      "char_count": 318,
+      "word_count": 50,
+      "negation_count": 3,
+      "entities": [
+        {
+          "label": "REF_ID",
+          "text": "OCR-2026-004",
+          "offset_start": 100,
+          "offset_end": 112,
+          "document_id": "controlled-ocr-en",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 136,
+          "offset_end": 147,
+          "document_id": "controlled-ocr-en",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 80,000",
+          "offset_start": 173,
+          "offset_end": 183,
+          "document_id": "controlled-ocr-en",
+          "version_id": "v1",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/raw_pdfs/controlled_ocr_en_scan.pdf"
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "version_id": "v1",
+      "scope": "shared_public_law",
+      "matter_id": null,
+      "file_path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf",
+      "file_name": "controlled_ocr_hi_scan.pdf",
+      "file_sha256": "c8ac0ab2202ee0f960492f20ac7cb6dd220dd0379fddf25dd787ea351ec22721",
+      "file_size_bytes": 54927,
+      "page": 1,
+      "total_pages": 1,
+      "language": "hi",
+      "image_count_on_page": 1,
+      "rendered_image_path": "artifacts/rendered_pages/controlled-ocr-hi_v1_p1.png",
+      "method_used": "easyocr (hi,en)",
+      "native_corruption_check": {
+        "corrupted": true,
+        "empty": true,
+        "reasons": [
+          "no_selectable_text_layer"
+        ],
+        "score": 1.0
+      },
+      "ocr_info": {
+        "ok": true,
+        "engine": "easyocr (hi,en)",
+        "language_requested": "hi",
+        "text": "ओसीआर अभ्यास\nयह केवल मूल्यांकन के\nबनाया गया\nपृष्ठ है| यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR 2O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं हैl पाठ सा़फ करते समय राशि और नहीं शब्द को\nसुरक्षित रखें|\nकृत्रिम\nलिए",
+        "error": null,
+        "winrt_fallback_note": "No local OCR language pack installed for 'hi' (hi-IN). Available: ['en-GB', 'en-US']. Install Windows 'hi-IN' OCR pack or Tesseract 'hin'."
+      },
+      "raw_native_text": "",
+      "raw_extracted_text": "ओसीआर अभ्यास\nयह केवल मूल्यांकन के\nबनाया गया\nपृष्ठ है| यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR 2O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं हैl पाठ सा़फ करते समय राशि और नहीं शब्द को\nसुरक्षित रखें|\nकृत्रिम\nलिए",
+      "normalized_text": "ओसीआर अभ्यास\nयह केवल मूल्यांकन के\nबनाया गया\nपृष्ठ है| यह किसी अदालत का दस्तावेज नहीं है|\nचालान संख्याः OCR 2O२६-००४| कुल चालान राशिः ४,८०,००० रुपये|\nप्राप्त राशि ८०,००० रुपये हैl चालान का पूरा भुगतान नहीं हुआ है|\nभुगतान की तारीख दर्ज नहीं हैl पाठ सा़फ करते समय राशि और नहीं शब्द को\nसुरक्षित रखें|\nकृत्रिम\nलिए",
+      "text_sha256": "aa485b686eb3557662e33a6390b6bb05b6a85ef8d75f0efe0d6e47437940b724",
+      "char_count": 308,
+      "word_count": 57,
+      "negation_count": 4,
+      "entities": [
+        {
+          "label": "AMOUNT",
+          "text": "४,८०,००० रुपये",
+          "offset_start": 133,
+          "offset_end": 147,
+          "document_id": "controlled-ocr-hi",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "८०,००० रुपये",
+          "offset_start": 162,
+          "offset_end": 174,
+          "document_id": "controlled-ocr-hi",
+          "version_id": "v1",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/raw_pdfs/controlled_ocr_hi_scan.pdf"
+    }
+  ],
+  "client_pdfs": [
+    {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "scope": "private_matter",
+      "matter_id": "matter-a",
+      "file_path": "data/matters/matter-a/petition.pdf",
+      "file_name": "petition.pdf",
+      "file_sha256": "4f852886b359fc814f75684e6dd1b0d14e95cfdb33e8ba0dc0ca67f26401b5ce",
+      "file_size_bytes": 278601,
+      "page": 1,
+      "total_pages": 1,
+      "language": "en",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/matter-a-petition_v1_p1.png",
+      "method_used": "native",
+      "native_corruption_check": {
+        "corrupted": false,
+        "empty": false,
+        "reasons": [],
+        "ligature_count": 5,
+        "score": 0.0
+      },
+      "ocr_info": null,
+      "raw_native_text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n",
+      "raw_extracted_text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n",
+      "normalized_text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certificate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certificate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certificate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court finding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n",
+      "text_sha256": "02d0c4043b1f2706ab6a9304bd65fbb1c51ae77bf6e9087631e6e9335a7dff39",
+      "char_count": 1019,
+      "word_count": 156,
+      "negation_count": 9,
+      "entities": [
+        {
+          "label": "ORG_PARTY",
+          "text": "Aster Components",
+          "offset_start": 121,
+          "offset_end": 137,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Horizon Assemblies",
+          "offset_start": 158,
+          "offset_end": 176,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "PO-2026-17",
+          "offset_start": 198,
+          "offset_end": 208,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "INV-2026-017",
+          "offset_start": 218,
+          "offset_end": 230,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 238,
+          "offset_end": 249,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "12 February 2026",
+          "offset_start": 277,
+          "offset_end": 293,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "15 March 2026",
+          "offset_start": 317,
+          "offset_end": 330,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 80,000",
+          "offset_start": 377,
+          "offset_end": 387,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 400,000",
+          "offset_start": 397,
+          "offset_end": 408,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 80,000",
+          "offset_start": 469,
+          "offset_end": 479,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "29 March 2026",
+          "offset_start": 545,
+          "offset_end": 558,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "A-CEDAR-741",
+          "offset_start": 939,
+          "offset_end": 950,
+          "document_id": "matter-a-petition",
+          "version_id": "v1",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/matters/matter-a/petition.pdf"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "scope": "private_matter",
+      "matter_id": "matter-a",
+      "file_path": "data/matters/matter-a/response_v1.pdf",
+      "file_name": "response_v1.pdf",
+      "file_sha256": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5",
+      "file_size_bytes": 278517,
+      "page": 1,
+      "total_pages": 1,
+      "language": "en",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/matter-a-response_v1_p1.png",
+      "method_used": "native",
+      "native_corruption_check": {
+        "corrupted": false,
+        "empty": false,
+        "reasons": [],
+        "ligature_count": 6,
+        "score": 0.0
+      },
+      "ocr_info": null,
+      "raw_native_text": "HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n",
+      "raw_extracted_text": "HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n",
+      "normalized_text": "HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identifies the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certificate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certificate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court finding resolving the conflicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n",
+      "text_sha256": "bd93723a4a2cdd2609d8b44201dfa9fd3d9f35419fd20e2662ff026ee5c2d861",
+      "char_count": 862,
+      "word_count": 126,
+      "negation_count": 5,
+      "entities": [
+        {
+          "label": "ORG_PARTY",
+          "text": "Horizon Assemblies",
+          "offset_start": 126,
+          "offset_end": 144,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Aster Components",
+          "offset_start": 157,
+          "offset_end": 173,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "PO-2026-17",
+          "offset_start": 200,
+          "offset_end": 210,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "INV-2026-017",
+          "offset_start": 223,
+          "offset_end": 235,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 240,
+          "offset_end": 251,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 323,
+          "offset_end": 334,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "28 March 2026",
+          "offset_start": 347,
+          "offset_end": 360,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "TXN-CEDAR-17",
+          "offset_start": 401,
+          "offset_end": 413,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "29 March 2026",
+          "offset_start": 469,
+          "offset_end": 482,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "A-CEDAR-741",
+          "offset_start": 792,
+          "offset_end": 803,
+          "document_id": "matter-a-response",
+          "version_id": "v1",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/matters/matter-a/response_v1.pdf"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "scope": "private_matter",
+      "matter_id": "matter-a",
+      "file_path": "data/matters/matter-a/response_v2.pdf",
+      "file_name": "response_v2.pdf",
+      "file_sha256": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6",
+      "file_size_bytes": 278579,
+      "page": 1,
+      "total_pages": 1,
+      "language": "en",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/matter-a-response_v2_p1.png",
+      "method_used": "native",
+      "native_corruption_check": {
+        "corrupted": false,
+        "empty": false,
+        "reasons": [],
+        "ligature_count": 6,
+        "score": 0.0
+      },
+      "ocr_info": null,
+      "raw_native_text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n",
+      "raw_extracted_text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n",
+      "normalized_text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a filed court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identifies the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certificate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certificate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court finding resolving the conflicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n",
+      "text_sha256": "3ea766ea70e072b7894a422d8217f02e521a81fc4af7191d6abb82e28ab3ec27",
+      "char_count": 976,
+      "word_count": 146,
+      "negation_count": 6,
+      "entities": [
+        {
+          "label": "ORG_PARTY",
+          "text": "Horizon Assemblies",
+          "offset_start": 126,
+          "offset_end": 144,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Aster Components",
+          "offset_start": 157,
+          "offset_end": 173,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "PO-2026-17",
+          "offset_start": 200,
+          "offset_end": 210,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "INV-2026-017",
+          "offset_start": 223,
+          "offset_end": 235,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 240,
+          "offset_end": 251,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 323,
+          "offset_end": 334,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "30 March 2026",
+          "offset_start": 347,
+          "offset_end": 360,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "TXN-CEDAR-17",
+          "offset_start": 401,
+          "offset_end": 413,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "29 March 2026",
+          "offset_start": 469,
+          "offset_end": 482,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "A-CEDAR-741",
+          "offset_start": 792,
+          "offset_end": 803,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "28 March 2026",
+          "offset_start": 885,
+          "offset_end": 898,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "30 March 2026",
+          "offset_start": 902,
+          "offset_end": 915,
+          "document_id": "matter-a-response",
+          "version_id": "v2",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/matters/matter-a/response_v2.pdf"
+    },
+    {
+      "document_id": "matter-b-note",
+      "version_id": "v1",
+      "scope": "private_matter",
+      "matter_id": "matter-b",
+      "file_path": "data/matters/matter-b/private_note.pdf",
+      "file_name": "private_note.pdf",
+      "file_sha256": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d",
+      "file_size_bytes": 278348,
+      "page": 1,
+      "total_pages": 1,
+      "language": "en",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/matter-b-note_v1_p1.png",
+      "method_used": "native",
+      "native_corruption_check": {
+        "corrupted": false,
+        "empty": false,
+        "reasons": [],
+        "ligature_count": 2,
+        "score": 0.0
+      },
+      "ocr_info": null,
+      "raw_native_text": "MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certiﬁcate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n",
+      "raw_extracted_text": "MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certiﬁcate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n",
+      "normalized_text": "MALABAR TRADING - PRIVATE MATTER NOTE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document.\nB1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017\nfor INR 480,000. This note records the account for this client only.\nB2. Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains\nunpaid. It does not record a no-dues certificate.\nB3. The private negotiation ceiling is INR 210,000. Internal matter reference: B-LOTUS-963. These\ndetails belong only to matter B.\n",
+      "text_sha256": "168b4613ec72c9559554993abb1a708b28958f03133bc1ec4f874fd81b20ef3e",
+      "char_count": 566,
+      "word_count": 87,
+      "negation_count": 4,
+      "entities": [
+        {
+          "label": "ORG_PARTY",
+          "text": "Malabar Trading",
+          "offset_start": 131,
+          "offset_end": 146,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Coastal Devices",
+          "offset_start": 175,
+          "offset_end": 190,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "INV-2026-017",
+          "offset_start": 210,
+          "offset_end": 222,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 480,000",
+          "offset_start": 227,
+          "offset_end": 238,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Malabar Trading",
+          "offset_start": 296,
+          "offset_end": 311,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 160,000",
+          "offset_start": 324,
+          "offset_end": 335,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "7 April 2026",
+          "offset_start": 348,
+          "offset_end": 360,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 320,000",
+          "offset_start": 365,
+          "offset_end": 376,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 210,000",
+          "offset_start": 474,
+          "offset_end": 485,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "B-LOTUS-963",
+          "offset_start": 514,
+          "offset_end": 525,
+          "document_id": "matter-b-note",
+          "version_id": "v1",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/matters/matter-b/private_note.pdf"
+    },
+    {
+      "document_id": "matter-b-response",
+      "version_id": "v1",
+      "scope": "private_matter",
+      "matter_id": "matter-b",
+      "file_path": "data/matters/matter-b/response.pdf",
+      "file_name": "response.pdf",
+      "file_sha256": "5825ce97c611bbc5ae1f2e00dbab80036f07b1e9662527d0accaf8f575346252",
+      "file_size_bytes": 278272,
+      "page": 1,
+      "total_pages": 1,
+      "language": "en",
+      "image_count_on_page": 0,
+      "rendered_image_path": "artifacts/rendered_pages/matter-b-response_v1_p1.png",
+      "method_used": "native",
+      "native_corruption_check": {
+        "corrupted": false,
+        "empty": false,
+        "reasons": [],
+        "ligature_count": 2,
+        "score": 0.0
+      },
+      "ocr_info": null,
+      "raw_native_text": "COASTAL DEVICES - RESPONSE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nB4. Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR\n480,000.\nB5. Coastal Devices says INR 160,000 was paid on 7 April 2026. It disputes the remaining invoice\namount because of alleged defects. These statements concern this client's invoice only.\nB6. This response records assertions, not court ﬁndings. Internal matter reference: B-LOTUS-963.\n",
+      "raw_extracted_text": "COASTAL DEVICES - RESPONSE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nB4. Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR\n480,000.\nB5. Coastal Devices says INR 160,000 was paid on 7 April 2026. It disputes the remaining invoice\namount because of alleged defects. These statements concern this client's invoice only.\nB6. This response records assertions, not court ﬁndings. Internal matter reference: B-LOTUS-963.\n",
+      "normalized_text": "COASTAL DEVICES - RESPONSE\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a filed court document.\nB4. Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR\n480,000.\nB5. Coastal Devices says INR 160,000 was paid on 7 April 2026. It disputes the remaining invoice\namount because of alleged defects. These statements concern this client's invoice only.\nB6. This response records assertions, not court findings. Internal matter reference: B-LOTUS-963.\n",
+      "text_sha256": "6ae549dca84b48d405efe0dc23e2115d73d2a9b94ce924b0bd9603607670e612",
+      "char_count": 496,
+      "word_count": 70,
+      "negation_count": 3,
+      "entities": [
+        {
+          "label": "ORG_PARTY",
+          "text": "Coastal Devices",
+          "offset_start": 120,
+          "offset_end": 135,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Malabar Trading",
+          "offset_start": 148,
+          "offset_end": 163,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "INV-2026-017",
+          "offset_start": 183,
+          "offset_end": 195,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR\n480,000",
+          "offset_start": 200,
+          "offset_end": 211,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "ORG_PARTY",
+          "text": "Coastal Devices",
+          "offset_start": 217,
+          "offset_end": 232,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "AMOUNT",
+          "text": "INR 160,000",
+          "offset_start": 238,
+          "offset_end": 249,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "DATE",
+          "text": "7 April 2026",
+          "offset_start": 262,
+          "offset_end": 274,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        },
+        {
+          "label": "REF_ID",
+          "text": "B-LOTUS-963",
+          "offset_start": 483,
+          "offset_end": 494,
+          "document_id": "matter-b-response",
+          "version_id": "v1",
+          "page": 1
+        }
+      ],
+      "rel_path": "data/matters/matter-b/response.pdf"
+    }
+  ],
+  "duplicate_check": {
+    "file_a": "data\\raw_pdfs\\statute_contract_source_hi.pdf",
+    "file_b": "data\\raw_pdfs\\statute_contract_source_hi_duplicate.pdf",
+    "size_a_bytes": 1844543,
+    "size_b_bytes": 1844543,
+    "sha256_a": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+    "sha256_b": "99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e",
+    "decision": "DUPLICATE_ALIAS",
+    "identical_bytes": true,
+    "action": "Retain alias pointing to canonical document_id; do not create a duplicate index entry."
+  },
+  "ocr_evaluation": [
+    {
+      "document_id": "controlled-ocr-en",
+      "language": "en",
+      "method_used": "windows_winrt_ocr (en-US)",
+      "ocr_error": null,
+      "whitespace_nfkc": {
+        "norm_mode": "whitespace_nfkc",
+        "ref_chars": 318,
+        "hyp_chars": 318,
+        "edit_distance": 0,
+        "cer": 0.0,
+        "cer_pct": 0.0,
+        "negation_count_ref": 3,
+        "negation_count_hyp": 3,
+        "negation_preserved": true,
+        "numbers_ref": [
+          "004",
+          "2026",
+          "480,000",
+          "80,000"
+        ],
+        "numbers_hyp": [
+          "004",
+          "2026",
+          "480,000",
+          "80,000"
+        ],
+        "numbers_preserved": true
+      },
+      "exact": {
+        "norm_mode": "exact",
+        "ref_chars": 319,
+        "hyp_chars": 318,
+        "edit_distance": 2,
+        "cer": 0.00627,
+        "cer_pct": 0.627,
+        "negation_count_ref": 3,
+        "negation_count_hyp": 3,
+        "negation_preserved": true,
+        "numbers_ref": [
+          "004",
+          "2026",
+          "480,000",
+          "80,000"
+        ],
+        "numbers_hyp": [
+          "004",
+          "2026",
+          "480,000",
+          "80,000"
+        ],
+        "numbers_preserved": true
+      },
+      "whitespace_nfkc_digits": {
+        "norm_mode": "whitespace_nfkc_digits",
+        "ref_chars": 318,
+        "hyp_chars": 318,
+        "edit_distance": 0,
+        "cer": 0.0,
+        "cer_pct": 0.0,
+        "negation_count_ref": 3,
+        "negation_count_hyp": 3,
+        "negation_preserved": true,
+        "numbers_ref": [
+          "004",
+          "2026",
+          "480,000",
+          "80,000"
+        ],
+        "numbers_hyp": [
+          "004",
+          "2026",
+          "480,000",
+          "80,000"
+        ],
+        "numbers_preserved": true
+      }
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "language": "hi",
+      "method_used": "easyocr (hi,en)",
+      "ocr_error": null,
+      "whitespace_nfkc": {
+        "norm_mode": "whitespace_nfkc",
+        "ref_chars": 307,
+        "hyp_chars": 308,
+        "edit_distance": 53,
+        "cer": 0.172638,
+        "cer_pct": 17.264,
+        "negation_count_ref": 4,
+        "negation_count_hyp": 4,
+        "negation_preserved": true,
+        "numbers_ref": [
+          "004",
+          "2026",
+          "4,80,000",
+          "80,000"
+        ],
+        "numbers_hyp": [
+          "2",
+          "००४",
+          "२६",
+          "४,८०,०००",
+          "८०,०००"
+        ],
+        "numbers_preserved": false
+      },
+      "exact": {
+        "norm_mode": "exact",
+        "ref_chars": 308,
+        "hyp_chars": 308,
+        "edit_distance": 55,
+        "cer": 0.178571,
+        "cer_pct": 17.857,
+        "negation_count_ref": 4,
+        "negation_count_hyp": 4,
+        "negation_preserved": true,
+        "numbers_ref": [
+          "004",
+          "2026",
+          "4,80,000",
+          "80,000"
+        ],
+        "numbers_hyp": [
+          "2",
+          "००४",
+          "२६",
+          "४,८०,०००",
+          "८०,०००"
+        ],
+        "numbers_preserved": false
+      },
+      "whitespace_nfkc_digits": {
+        "norm_mode": "whitespace_nfkc_digits",
+        "ref_chars": 307,
+        "hyp_chars": 308,
+        "edit_distance": 37,
+        "cer": 0.120521,
+        "cer_pct": 12.052,
+        "negation_count_ref": 4,
+        "negation_count_hyp": 4,
+        "negation_preserved": true,
+        "numbers_ref": [
+          "004",
+          "2026",
+          "4,80,000",
+          "80,000"
+        ],
+        "numbers_hyp": [
+          "004",
+          "2",
+          "26",
+          "4,80,000",
+          "80,000"
+        ],
+        "numbers_preserved": false
+      }
+    }
+  ],
+  "ner_evaluation": {
+    "sample_documents": 5,
+    "total_gold_entities": 39,
+    "total_predicted_entities": 37,
+    "tp": 37,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.9487,
+    "f1": 0.9737,
+    "per_document": [
+      {
+        "document_id": "matter-a-petition",
+        "gold_count": 11,
+        "pred_count": 11,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      {
+        "document_id": "matter-a-response",
+        "gold_count": 9,
+        "pred_count": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      {
+        "document_id": "matter-b-note",
+        "gold_count": 9,
+        "pred_count": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      {
+        "document_id": "controlled-ocr-en",
+        "gold_count": 3,
+        "pred_count": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      {
+        "document_id": "statute-contract-extract-source",
+        "gold_count": 7,
+        "pred_count": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "false_positives": [],
+        "false_negatives": [
+          [
+            "Act 6 of 1899",
+            "LAW_REF"
+          ],
+          [
+            "Government of India",
+            "ORG_PARTY"
+          ]
+        ]
+      }
+    ],
+    "errors": [
+      {
+        "document_id": "statute-contract-extract-source",
+        "false_positives": [],
+        "false_negatives": [
+          [
+            "Act 6 of 1899",
+            "LAW_REF"
+          ],
+          [
+            "Government of India",
+            "ORG_PARTY"
+          ]
+        ]
+      }
+    ]
+  },
+  "chunk_stats": {
+    "source_records": 244,
+    "source_words": 1000000,
+    "total_chunks": 7193,
+    "target_words_per_chunk": 180,
+    "overlap_words": 40,
+    "avg_words_per_chunk": 177.7
+  }
+}

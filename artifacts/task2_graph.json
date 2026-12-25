@@ -1,0 +1,485 @@
+{
+  "summary": {
+    "selected_record_count": 13,
+    "selected_document_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract",
+      "sc-796c056cd27c4167",
+      "sc-7e4e483983b04ca5",
+      "sc-2438a5933b0f5db1",
+      "sc-a2ed0c333c005b26",
+      "sc-74f1b1c23655d62b",
+      "sc-efbf193a24e75f12",
+      "sc-ab2a746e4d3deaf9",
+      "sc-8fcec41b4f558d04",
+      "sc-cda23a965265eca6",
+      "sc-abaf0e20b5b849c1"
+    ],
+    "statutory_extract_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ],
+    "node_count": 18,
+    "edge_count": 26,
+    "ambiguous_edge_count": 4,
+    "missing_metadata_docs": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "statute-contract-extract",
+      "node_type": "statutory_extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract",
+      "metadata_note": "missing_court_and_date"
+    },
+    {
+      "id": "statute-arbitration-extract",
+      "node_type": "statutory_extract",
+      "title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract",
+      "metadata_note": "missing_court_and_date"
+    },
+    {
+      "id": "statute-limitation-extract",
+      "node_type": "statutory_extract",
+      "title": "Limitation Act, 1963 - supplied page 10",
+      "court": null,
+      "decision_date": null,
+      "document_type": "statutory_extract",
+      "metadata_note": "missing_court_and_date"
+    },
+    {
+      "id": "sc-796c056cd27c4167",
+      "node_type": "judgment",
+      "title": "Fateh Chand vs Balkishan Das",
+      "court": "Supreme Court of India",
+      "decision_date": "1963-01-15",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-7e4e483983b04ca5",
+      "node_type": "judgment",
+      "title": "Maula Bux vs Union Of India",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-2438a5933b0f5db1",
+      "node_type": "judgment",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2003-04-17",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-a2ed0c333c005b26",
+      "node_type": "judgment",
+      "title": "M/S. Kailash Nath Associates vs Delhi Development Authority & Anr",
+      "court": "Supreme Court of India",
+      "decision_date": "2015-01-09",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-74f1b1c23655d62b",
+      "node_type": "judgment",
+      "title": "The State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw ...",
+      "court": "Supreme Court of India",
+      "decision_date": "2023-04-17",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-efbf193a24e75f12",
+      "node_type": "judgment",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat",
+      "court": "Supreme Court of India",
+      "decision_date": "2011-01-14",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-ab2a746e4d3deaf9",
+      "node_type": "judgment",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2008-09-18",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-8fcec41b4f558d04",
+      "node_type": "judgment",
+      "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "court": "Supreme Court of India",
+      "decision_date": "1953-11-16",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-cda23a965265eca6",
+      "node_type": "judgment",
+      "title": "K.K. Modi vs K.N. Modi & Ors",
+      "court": "Supreme Court of India",
+      "decision_date": "1998-02-04",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "sc-abaf0e20b5b849c1",
+      "node_type": "judgment",
+      "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+      "court": "Supreme Court of India",
+      "decision_date": "2021-03-10",
+      "document_type": "judgment",
+      "metadata_note": "present"
+    },
+    {
+      "id": "STATUTE_SEC:ICA_1872#S73",
+      "node_type": "statute_section",
+      "label": "Section 73 (Indian Contract Act, 1872)",
+      "statute_doc_id": "statute-contract-extract",
+      "statute_chunk_id": "statute-contract-extract::c0002",
+      "statute_offset_start": 1996,
+      "statute_offset_end": 2467
+    },
+    {
+      "id": "STATUTE_SEC:ICA_1872#S74",
+      "node_type": "statute_section",
+      "label": "Section 74 (Indian Contract Act, 1872)",
+      "statute_doc_id": "statute-contract-extract",
+      "statute_chunk_id": "statute-contract-extract::c0015",
+      "statute_offset_start": 11960,
+      "statute_offset_end": 12444
+    },
+    {
+      "id": "STATUTE_SEC:ICA_1872#S75",
+      "node_type": "statute_section",
+      "label": "Section 75 (Indian Contract Act, 1872)",
+      "statute_doc_id": "statute-contract-extract",
+      "statute_chunk_id": "statute-contract-extract::c0019",
+      "statute_offset_start": 15444,
+      "statute_offset_end": 15903
+    },
+    {
+      "id": "STATUTE_SEC:ICA_1872#S72",
+      "node_type": "statute_section",
+      "label": "Section 72 (Indian Contract Act, 1872)",
+      "statute_doc_id": "statute-contract-extract",
+      "statute_chunk_id": "statute-contract-extract::c0001",
+      "statute_offset_start": 1260,
+      "statute_offset_end": 1725
+    },
+    {
+      "id": "STATUTE_SEC:ACA_1996#S7",
+      "node_type": "statute_section",
+      "label": "Section 7 (Arbitration & Conciliation Act, 1996)",
+      "statute_doc_id": "statute-arbitration-extract",
+      "statute_chunk_id": "statute-arbitration-extract::c0002",
+      "statute_offset_start": 2393,
+      "statute_offset_end": 2837
+    }
+  ],
+  "edges": [
+    {
+      "source": "statute-contract-extract",
+      "target": "STATUTE_SEC:ICA_1872#S73",
+      "relation": "defines_section",
+      "evidence_doc_id": "statute-contract-extract",
+      "offset_start": 1996,
+      "offset_end": 2416,
+      "supporting_passage": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from",
+      "ambiguous": false,
+      "note": "Exact section heading located inside supplied statutory extract."
+    },
+    {
+      "source": "statute-contract-extract",
+      "target": "STATUTE_SEC:ICA_1872#S74",
+      "relation": "defines_section",
+      "evidence_doc_id": "statute-contract-extract",
+      "offset_start": 11960,
+      "offset_end": 12380,
+      "supporting_passage": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas",
+      "ambiguous": false,
+      "note": "Exact section heading located inside supplied statutory extract."
+    },
+    {
+      "source": "statute-contract-extract",
+      "target": "STATUTE_SEC:ICA_1872#S75",
+      "relation": "defines_section",
+      "evidence_doc_id": "statute-contract-extract",
+      "offset_start": 15444,
+      "offset_end": 15864,
+      "supporting_passage": "75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully \nrescinds a contract is entitled to compensation for any damage which he has sustained through the  \nnon-fulfilment of the contract. \nIllustration \nA, a singer, contracts with B, the manager of a theatre, to sing at his theatre for two nights in every week during the next two \nmonths, and B engages to pay her 100 rupees for eac",
+      "ambiguous": false,
+      "note": "Exact section heading located inside supplied statutory extract."
+    },
+    {
+      "source": "statute-contract-extract",
+      "target": "STATUTE_SEC:ICA_1872#S72",
+      "relation": "defines_section",
+      "evidence_doc_id": "statute-contract-extract",
+      "offset_start": 1260,
+      "offset_end": 1680,
+      "supporting_passage": "72. Liability of person to whom money is paid, or thing delivered, by mistake or under \ncoercion.—A person to whom money has been paid, or anything delivered, by mistake or under coercion, \nmust repay or return it. \nIllustrations \n(a)A and B jointly owe 100 rupees to C, A alone pays the amount to C, and B, not knowing this fact, pays 100 rupees over \nagain to C. C is bound to repay the amount to B. \n(b)A railway comp",
+      "ambiguous": false,
+      "note": "Exact section heading located inside supplied statutory extract."
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "target": "STATUTE_SEC:ACA_1996#S7",
+      "relation": "defines_section",
+      "evidence_doc_id": "statute-arbitration-extract",
+      "offset_start": 2393,
+      "offset_end": 2813,
+      "supporting_passage": "7. Arbitration agreement.—(1) In this Part, “arbitration agreement” means an agreement by the \nparties to submit to arbitration all or certain disputes which have arisen or which may arise between them \nin respect of a defined legal relationship, whether contractual or not. \n(2) An arbitration agreement may be in the form of an arbitration clause in a contract or in the form of \na separate agreement. \n(3) An arbitrat",
+      "ambiguous": false,
+      "note": "Exact section heading located inside supplied statutory extract."
+    },
+    {
+      "source": "sc-796c056cd27c4167",
+      "target": "STATUTE_SEC:ICA_1872#S74",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-796c056cd27c4167",
+      "offset_start": 2733,
+      "offset_end": 3065,
+      "supporting_passage": "er property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a con",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-7e4e483983b04ca5",
+      "target": "STATUTE_SEC:ICA_1872#S74",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-7e4e483983b04ca5",
+      "offset_start": 1472,
+      "offset_end": 1797,
+      "supporting_passage": "the view that the forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited was not unreasonable s. 74 of the Contract Act had no. application and that the deposits so made could be regarded as earnest money.\n\nHELD: The High Court was., in error in disallowing the appella",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-7e4e483983b04ca5",
+      "target": "sc-796c056cd27c4167",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-7e4e483983b04ca5",
+      "offset_start": 2407,
+      "offset_end": 2698,
+      "supporting_passage": "paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s. 74 applied thereto. [933 E- F] Fateh Chand v. Balkishan Dass, [1964] 1 S.C.R. 515, relied on. Contrary view in Natesa Aiyar v. Appavu Padayachi,\n\n(1913) LL.R. 38 Mad. 178, Singer Man",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "STATUTE_SEC:ICA_1872#S73",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 85713,
+      "offset_end": 86057,
+      "supporting_passage": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the parties was in any way unreasonable. It has been specifically mentioned that it wa",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "STATUTE_SEC:ICA_1872#S74",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 48417,
+      "offset_end": 48747,
+      "supporting_passage": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that thi",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "STATUTE_SEC:ICA_1872#S75",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 3788,
+      "offset_end": 4098,
+      "supporting_passage": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clauses (i) to (iv) of sub-section (2)(a) of Section 3",
+      "ambiguous": true,
+      "note": "Bare section number linked using document-level 'contract act' context; flagged as ambiguous."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "STATUTE_SEC:ACA_1996#S7",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 23896,
+      "offset_end": 24227,
+      "supporting_passage": "policy and require to be adjudged void.\" Further, in Renusagar Power Co. Ltd. v. General Electric Co. [1994 Supp. (1) SCC 644], this Court considered Section 7(1) of the Arbitration (Protocol and Convention) Act, 1937 which inter alia provided that a foreign award may not be enforced under the said Act, if the Court dealing with",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "sc-796c056cd27c4167",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 56352,
+      "offset_end": 56643,
+      "supporting_passage": "the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chem",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "sc-7e4e483983b04ca5",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 56410,
+      "offset_end": 56699,
+      "supporting_passage": "td. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 SCC 649] and Union of India v.",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-a2ed0c333c005b26",
+      "target": "STATUTE_SEC:ICA_1872#S73",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-a2ed0c333c005b26",
+      "offset_start": 50499,
+      "offset_end": 50829,
+      "supporting_passage": "tion is unreasonable or is by way of penalty, party who has committed the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act.\n\n(3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of contract, the person aggrieved by the breach is not r",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-a2ed0c333c005b26",
+      "target": "STATUTE_SEC:ICA_1872#S74",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-a2ed0c333c005b26",
+      "offset_start": 32947,
+      "offset_end": 33277,
+      "supporting_passage": "ld of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the property was ultimately auctioned in the year 1994 at a price which fetched",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-a2ed0c333c005b26",
+      "target": "sc-796c056cd27c4167",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-a2ed0c333c005b26",
+      "offset_start": 36330,
+      "offset_end": 36621,
+      "supporting_passage": "ions 73 and 75, compensation is payable for breach of contract under Section 74 only where damage or loss is caused by such breach.\n\n34. In Fateh Chand v. Balkishan Das, 1964 SCR (1) 515, this Court held: \"The section is clearly an attempt to eliminate the somewhat elaborate refinements mad",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-a2ed0c333c005b26",
+      "target": "sc-7e4e483983b04ca5",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-a2ed0c333c005b26",
+      "offset_start": 40258,
+      "offset_end": 40547,
+      "supporting_passage": "uch compensation has to be ascertained having regard to the conditions existing on the date of the breach.\"(At page 530)\n\n35. Similarly, in Maula Bux v. Union of India (UOI), 1970 (1) SCR 928, it was held: \"Forfeiture of earnest money under a contract for sale of propertymovable or immova",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-a2ed0c333c005b26",
+      "target": "sc-2438a5933b0f5db1",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-a2ed0c333c005b26",
+      "offset_start": 46530,
+      "offset_end": 46819,
+      "supporting_passage": "ing the same, so that the respondents would have had an opportunity of meeting such a claim.\"(At page 142)\n\n37. And finally in ONGC Ltd. v. Saw Pipes Ltd., (2003) 5 SCC 705, it was held: \"64. It is apparent from the aforesaid reasoning recorded by the Arbitral Tribunal that it failed to c",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-74f1b1c23655d62b",
+      "target": "sc-2438a5933b0f5db1",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-74f1b1c23655d62b",
+      "offset_start": 12,
+      "offset_end": 301,
+      "supporting_passage": "N THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO. 3481 OF 2022 State of Gujarat and Anr....Appellant(s) Versus M/s Saw Pipes Ltd....Respondent(s) (known as Jindal Saw Ltd.) JUDGMENT\n\nM.R. SHAH, J.\n\n1. Feeling aggrieved and dissatisfied with the impugned judgment a",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-efbf193a24e75f12",
+      "target": "STATUTE_SEC:ACA_1996#S7",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-efbf193a24e75f12",
+      "offset_start": 16720,
+      "offset_end": 17024,
+      "supporting_passage": "Rs. 1,800/-?\n\n3. Whether Plaintiff is entitled to claim Rs. 15,625/- in connection with excavated stuff?\n\n4. Whether Plaintiff is entitled to claim Rs. 7,585/- for guide bunds?\n\n5. Whether Plaintiff is entitled to claim Rs 5,640/- for pitching work?\n\n6. Whether Petitioner is entitled to claim Rs. 13,24",
+      "ambiguous": true,
+      "note": "Bare section number linked using document-level 'arbitration' context; flagged as ambiguous."
+    },
+    {
+      "source": "sc-efbf193a24e75f12",
+      "target": "sc-ab2a746e4d3deaf9",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-efbf193a24e75f12",
+      "offset_start": 13269,
+      "offset_end": 13564,
+      "supporting_passage": "eat detail by the arbitrator who was none other than the counsel of the respondent Railways.\" 8) In [National Insurance Company Limited vs. Boghara Polyfab Private Ltd.], (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    },
+    {
+      "source": "sc-ab2a746e4d3deaf9",
+      "target": "STATUTE_SEC:ACA_1996#S7",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-ab2a746e4d3deaf9",
+      "offset_start": 20633,
+      "offset_end": 20942,
+      "supporting_passage": "that the scheme of section 11 of the Act required the Chief Justice or his designate to decide whether there is an arbitration\n\nagreement in terms of Section 7 of the Act before exercising his power under Section 11(6) of the Act and its implications. It was of the view that sub-sections (4), (5) and (6) of",
+      "ambiguous": true,
+      "note": "Bare section number linked using document-level 'arbitration' context; flagged as ambiguous."
+    },
+    {
+      "source": "sc-cda23a965265eca6",
+      "target": "STATUTE_SEC:ACA_1996#S7",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-cda23a965265eca6",
+      "offset_start": 17932,
+      "offset_end": 18253,
+      "supporting_passage": "uirements of a written agreement, existing or future disputes and an intention to refer them to arbitration. (Vide Section 2 Arbitration Act 1940 and Section 7 Arbitration and Conciliation Act, 1996). In the case of [Smt. Rukmanibai Gupta v. Collector, Jabalpur & Ors.] [(1980) 4 SCC 556], this Court dwelt upon the fact",
+      "ambiguous": false,
+      "note": "Explicit Act + Section mention; citation does not imply current law or agreement."
+    },
+    {
+      "source": "sc-abaf0e20b5b849c1",
+      "target": "STATUTE_SEC:ACA_1996#S7",
+      "relation": "cites_section",
+      "evidence_doc_id": "sc-abaf0e20b5b849c1",
+      "offset_start": 24326,
+      "offset_end": 24635,
+      "supporting_passage": "ef Justice, or his designate, to 10 Section 11(9) of the 1996 Act. 11 (2005) 8 SCC 618.\n\ndecide whether there is an arbitration agreement in terms of Section 7, before exercising the default power for making the appointment of the arbitrator. The scope of power at the pre-reference stage would be as follows:",
+      "ambiguous": true,
+      "note": "Bare section number linked using document-level 'arbitration' context; flagged as ambiguous."
+    },
+    {
+      "source": "sc-abaf0e20b5b849c1",
+      "target": "sc-ab2a746e4d3deaf9",
+      "relation": "cites_case",
+      "evidence_doc_id": "sc-abaf0e20b5b849c1",
+      "offset_start": 28335,
+      "offset_end": 28630,
+      "supporting_passage": "exercise of his power and on the qualifications of the arbitrator or arbitrators.” 13\n\n21. Subsequently, in National Insurance Co. Ltd. v. Boghara Polyfab Pvt. Ltd.,12 the Court classified the preliminary issues to be decided by the Chief Justice of India, / Chief Justice of a High Court, as t",
+      "ambiguous": false,
+      "note": "Case alias mention inside judgment text; indicates reference only, not approval/disapproval."
+    }
+  ]
+}

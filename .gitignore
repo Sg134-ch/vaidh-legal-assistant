@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+DEMO_SCRIPT.md
+HANDWRITTEN_ANSWERS.md
+HANDWRITTEN_ANSWERS.pdf
+TECHNICAL_REPORT.md
+Applied_AI_Student_Pack/

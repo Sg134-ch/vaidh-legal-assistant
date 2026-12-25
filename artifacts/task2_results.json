@@ -1,0 +1,4007 @@
+{
+  "coverage": {
+    "source_records": 244,
+    "source_words": 1000000,
+    "total_chunks": 7193,
+    "bm25_vocab_size": 22610,
+    "bm25_build_seconds": 2.34,
+    "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "dense_embedding_dim": 384,
+    "dense_build_seconds": 521.99,
+    "dense_f32_mb": 10.54,
+    "dense_f16_mb": 5.27,
+    "hybrid_fusion": "Reciprocal Rank Fusion (k=60)",
+    "eval_matching_rule": {
+      "top_k": 5,
+      "document_level": "Exact document_id match; deduplicate preserving rank order before top-5.",
+      "passage_level": "Same document_id and text_sha256 with >= 25% of reference span chars overlapped; count each reference once."
+    }
+  },
+  "q10_derivation": {
+    "source_file": "data\\matters\\matter-a\\petition.pdf",
+    "derived_question": "What does Indian law state about whether a disputed no-dues certificate prevents further payment claims or arbitration, including material supporting and limiting further claims?",
+    "extracted_issue_clause": "whether a disputed no-dues certificate prevents further payment claims or arbitration.",
+    "extracted_dispute_clause": "disputes that the certificate was voluntary and denies that the invoice was fully settled."
+  },
+  "summary_table": {
+    "sparse": {
+      "doc_recall_at_5": 0.95,
+      "doc_mrr_at_5": 0.8083,
+      "passage_recall_at_5": 0.7,
+      "passage_mrr_at_5": 0.52
+    },
+    "dense": {
+      "doc_recall_at_5": 1.0,
+      "doc_mrr_at_5": 0.925,
+      "passage_recall_at_5": 0.6,
+      "passage_mrr_at_5": 0.4583
+    },
+    "hybrid": {
+      "doc_recall_at_5": 1.0,
+      "doc_mrr_at_5": 0.8583,
+      "passage_recall_at_5": 0.6,
+      "passage_mrr_at_5": 0.5
+    }
+  },
+  "per_query": {
+    "sparse": [
+      {
+        "query_id": "Q01",
+        "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 32.08
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-796c056cd27c4167"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.5,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 26.34241,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-796c056cd27c4167::c0029",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 22.87532,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0099",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 19.78084,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 19.76394,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0107",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 18.20708,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.49
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.25,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0099",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 31.04269,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0069",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 30.27773,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 29.96508,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-796c056cd27c4167::c0030",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 29.94319,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0070",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 29.80545,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.14
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0067",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 37.05112,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 36.49759,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0115",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 34.65782,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-2438a5933b0f5db1::c0107",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 28.98441,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0066",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 27.32224,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 9.09
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_ref_ids": [
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-efbf193a24e75f12::c0018",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 36.69837,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 33.75441,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-efbf193a24e75f12::c0015",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 31.70905,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-efbf193a24e75f12::c0009",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 28.52588,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-efbf193a24e75f12::c0017",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 27.97705,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 11.71
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6",
+            "sc-71a194b827fe7b96",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-4c4284c9c3e39208::c0009",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 26.64915,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-d49d61fc4803b680::c0019",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 22.73751,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-4c4284c9c3e39208::c0002",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 21.47989,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-4c4284c9c3e39208::c0007",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 21.13976,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-4c4284c9c3e39208::c0010",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 20.93387,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 5.98
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a",
+            "sc-b054af6aaabcea54",
+            "sc-d49d61fc4803b680",
+            "sc-2a0201a6338e4e2f"
+          ],
+          "doc_ref_ids": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0056",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 37.1408,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 29.92897,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0027",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 26.47926,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0064",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 22.74161,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0061",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 22.70165,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.52
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-eca0bff456758075"
+          ],
+          "doc_ref_ids": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 5,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.2
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-8fcec41b4f558d04::c0024",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 24.6842,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-8fcec41b4f558d04::c0001",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 24.22943,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-8fcec41b4f558d04::c0034",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 22.33239,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-8fcec41b4f558d04::c0000",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 22.21305,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-8fcec41b4f558d04::c0021",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 21.76522,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 9.09
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-cda23a965265eca6",
+            "sc-6bad088d09bc41c0",
+            "sc-a6aa042ca337af37",
+            "sc-4c4284c9c3e39208",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-cda23a965265eca6"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-cda23a965265eca6::c0018",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 26.3962,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-cda23a965265eca6::c0020",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 15.9893,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-cda23a965265eca6::c0052",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 15.78442,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-cda23a965265eca6::c0036",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 15.78131,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-cda23a965265eca6::c0038",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 15.4214,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "filters": {
+          "court": null,
+          "decision_date_to": null,
+          "document_type": "statutory_extract"
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 36,
+          "excluded_reasons": {
+            "document_type_mismatch": 7157
+          },
+          "elapsed_ms": 11.27
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_ref_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 28.06076,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 2,
+            "chunk_id": "statute-contract-extract::c0016",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 22.81873,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 3,
+            "chunk_id": "statute-contract-extract::c0019",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 22.07509,
+            "decision_date": null,
+            "pdf_page": 32
+          },
+          {
+            "rank": 4,
+            "chunk_id": "statute-contract-extract::c0002",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 20.97515,
+            "decision_date": null,
+            "pdf_page": 29
+          },
+          {
+            "rank": 5,
+            "chunk_id": "statute-contract-extract::c0017",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 20.48985,
+            "decision_date": null,
+            "pdf_page": 31
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "question": "What does Indian law state about whether a disputed no-dues certificate prevents further payment claims or arbitration, including material supporting and limiting further claims?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "sparse",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 9.25
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-649bcb272dd36a69"
+          ],
+          "doc_ref_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 0.5,
+          "doc_mrr_at_k": 0.3333,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 2,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-d49d61fc4803b680::c0007",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 23.04526,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0110",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 22.02105,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0036",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 22.01279,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0072",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 21.838,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0035",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 19.99132,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          }
+        ]
+      }
+    ],
+    "dense": [
+      {
+        "query_id": "Q01",
+        "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 54.2
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-796c056cd27c4167"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-796c056cd27c4167::c0031",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 0.62865,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.61552,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.59844,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-26aa2adfaf277f30::c0010",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.59311,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-7e4e483983b04ca5::c0015",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "score": 0.58575,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.42
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.25,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-796c056cd27c4167::c0030",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 0.67054,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.63657,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0076",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.63539,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-796c056cd27c4167::c0037",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 0.63111,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-7e4e483983b04ca5::c0019",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "score": 0.61565,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.75
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ],
+          "doc_ref_ids": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 3,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.3333
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0107",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.70261,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.66688,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.65205,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-7e4e483983b04ca5::c0019",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "score": 0.63697,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0106",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.63624,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 8.4
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-efbf193a24e75f12::c0017",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.7193,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-efbf193a24e75f12::c0018",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.67983,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-efbf193a24e75f12::c0013",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.66483,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-efbf193a24e75f12::c0015",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.66192,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0054",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.63549,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.45
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-f779aac6b4d00d4a",
+            "sc-2438a5933b0f5db1",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-4c4284c9c3e39208::c0009",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 0.74714,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-4c4284c9c3e39208::c0002",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 0.67725,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-d49d61fc4803b680::c0022",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 0.63747,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-d49d61fc4803b680::c0016",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 0.61826,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-d49d61fc4803b680::c0038",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 0.61762,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 6.77
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6",
+            "sc-2a0201a6338e4e2f"
+          ],
+          "doc_ref_ids": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.73123,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0061",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.70326,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0063",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.68676,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.68394,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0003",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.65741,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 15.24
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-bec88fc1a11ac879",
+            "sc-fd3ffa5f4f8b0112",
+            "sc-dbf4fc5fb3102d53"
+          ],
+          "doc_ref_ids": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-8fcec41b4f558d04::c0021",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.52192,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-03d72be4fab2889e::c0059",
+            "document_id": "sc-03d72be4fab2889e",
+            "title": "Anz Grindlays Bank Limited & Ors., Etc vs Directorate Of Enforcement & Ors., Etc",
+            "score": 0.50582,
+            "decision_date": "2005-05-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-8fcec41b4f558d04::c0020",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.48132,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-bec88fc1a11ac879::c0027",
+            "document_id": "sc-bec88fc1a11ac879",
+            "title": "The State Of West Bengal And Others vs Naba Kumar Seal",
+            "score": 0.47574,
+            "decision_date": "1960-08-29",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-8fcec41b4f558d04::c0034",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.46076,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 11.52
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-cda23a965265eca6",
+            "sc-2438a5933b0f5db1",
+            "sc-71a194b827fe7b96",
+            "sc-d49d61fc4803b680",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-cda23a965265eca6"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-cda23a965265eca6::c0018",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.75801,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-cda23a965265eca6::c0020",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.68064,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-cda23a965265eca6::c0019",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.65578,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-cda23a965265eca6::c0016",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.63905,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0003",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.60378,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "filters": {
+          "court": null,
+          "decision_date_to": null,
+          "document_type": "statutory_extract"
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 36,
+          "excluded_reasons": {
+            "document_type_mismatch": 7157
+          },
+          "elapsed_ms": 11.56
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract"
+          ],
+          "doc_ref_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 4,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.25
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "statute-contract-extract::c0002",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.63931,
+            "decision_date": null,
+            "pdf_page": 29
+          },
+          {
+            "rank": 2,
+            "chunk_id": "statute-contract-extract::c0020",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.55512,
+            "decision_date": null,
+            "pdf_page": 32
+          },
+          {
+            "rank": 3,
+            "chunk_id": "statute-contract-extract::c0017",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.53478,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 4,
+            "chunk_id": "statute-contract-extract::c0016",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.52399,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 5,
+            "chunk_id": "statute-contract-extract::c0003",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.48517,
+            "decision_date": null,
+            "pdf_page": 29
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "question": "What does Indian law state about whether a disputed no-dues certificate prevents further payment claims or arbitration, including material supporting and limiting further claims?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "dense",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 9.21
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 2,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-efbf193a24e75f12::c0015",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.67899,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-efbf193a24e75f12::c0014",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.64491,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-d49d61fc4803b680::c0000",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 0.64314,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0054",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.64136,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.6386,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          }
+        ]
+      }
+    ],
+    "hybrid": [
+      {
+        "query_id": "Q01",
+        "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 14.09
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-796c056cd27c4167"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.3333,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.03252,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.0315,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-796c056cd27c4167::c0031",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 0.03132,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-26aa2adfaf277f30::c0010",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.02991,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0098",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.02941,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 11.06
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.25,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-796c056cd27c4167::c0030",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 0.03202,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.032,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-2438a5933b0f5db1::c0099",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.03132,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-796c056cd27c4167::c0037",
+            "document_id": "sc-796c056cd27c4167",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 0.03078,
+            "decision_date": "1963-01-15",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-7e4e483983b04ca5::c0019",
+            "document_id": "sc-7e4e483983b04ca5",
+            "title": "Maula Bux vs Union Of India",
+            "score": 0.03031,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 10.18
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0107",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.03202,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.032,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 0.03105,
+            "decision_date": "1969-08-19",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-2438a5933b0f5db1::c0067",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.03048,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0106",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 0.02947,
+            "decision_date": "2003-04-17",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 7.9
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-efbf193a24e75f12::c0018",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.03252,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-efbf193a24e75f12::c0017",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.03178,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-efbf193a24e75f12::c0015",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.0315,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0054",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.03054,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0057",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.02964,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 11.88
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-71a194b827fe7b96",
+            "sc-f779aac6b4d00d4a",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-4c4284c9c3e39208::c0009",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 0.03279,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-4c4284c9c3e39208::c0002",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 0.032,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-d49d61fc4803b680::c0019",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 0.03083,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-d49d61fc4803b680::c0022",
+            "document_id": "sc-d49d61fc4803b680",
+            "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+            "score": 0.03058,
+            "decision_date": "2004-01-05",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-4c4284c9c3e39208::c0007",
+            "document_id": "sc-4c4284c9c3e39208",
+            "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+            "score": 0.02991,
+            "decision_date": "1988-03-24",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 9.58
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-2a0201a6338e4e2f",
+            "sc-cda23a965265eca6",
+            "sc-ab2a746e4d3deaf9",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.03252,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0061",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.03151,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0004",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.03033,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0063",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.02698,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0015",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.02669,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 12.35
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-eca0bff456758075",
+            "sc-bec88fc1a11ac879",
+            "sc-fd3ffa5f4f8b0112"
+          ],
+          "doc_ref_ids": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-8fcec41b4f558d04::c0021",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.03178,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-8fcec41b4f558d04::c0034",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.03126,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-8fcec41b4f558d04::c0024",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.03068,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-8fcec41b4f558d04::c0022",
+            "document_id": "sc-8fcec41b4f558d04",
+            "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+            "score": 0.02881,
+            "decision_date": "1953-11-16",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-03d72be4fab2889e::c0059",
+            "document_id": "sc-03d72be4fab2889e",
+            "title": "Anz Grindlays Bank Limited & Ors., Etc vs Directorate Of Enforcement & Ors., Etc",
+            "score": 0.02789,
+            "decision_date": "2005-05-05",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": "2005-12-31",
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 3924,
+          "excluded_reasons": {
+            "after_decision_date_to": 3233,
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 13.21
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-cda23a965265eca6",
+            "sc-2438a5933b0f5db1",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-cda23a965265eca6"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-cda23a965265eca6::c0018",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.03279,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-cda23a965265eca6::c0020",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.03226,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-cda23a965265eca6::c0016",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.02971,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-cda23a965265eca6::c0036",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.02932,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-cda23a965265eca6::c0052",
+            "document_id": "sc-cda23a965265eca6",
+            "title": "K.K. Modi vs K.N. Modi & Ors",
+            "score": 0.02921,
+            "decision_date": "1998-02-04",
+            "pdf_page": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "filters": {
+          "court": null,
+          "decision_date_to": null,
+          "document_type": "statutory_extract"
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 36,
+          "excluded_reasons": {
+            "document_type_mismatch": 7157
+          },
+          "elapsed_ms": 9.53
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract"
+          ],
+          "doc_ref_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "statute-contract-extract::c0002",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.03202,
+            "decision_date": null,
+            "pdf_page": 29
+          },
+          {
+            "rank": 2,
+            "chunk_id": "statute-contract-extract::c0016",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.03175,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 3,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.03132,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 4,
+            "chunk_id": "statute-contract-extract::c0017",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.03126,
+            "decision_date": null,
+            "pdf_page": 31
+          },
+          {
+            "rank": 5,
+            "chunk_id": "statute-contract-extract::c0019",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 0.03102,
+            "decision_date": null,
+            "pdf_page": 32
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "question": "What does Indian law state about whether a disputed no-dues certificate prevents further payment claims or arbitration, including material supporting and limiting further claims?",
+        "filters": {
+          "court": "Supreme Court of India",
+          "decision_date_to": null,
+          "document_type": null
+        },
+        "meta": {
+          "method": "hybrid",
+          "eligible_chunks": 7157,
+          "excluded_reasons": {
+            "missing_court_metadata": 36
+          },
+          "elapsed_ms": 11.54
+        },
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 2,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.03031,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 2,
+            "chunk_id": "sc-efbf193a24e75f12::c0015",
+            "document_id": "sc-efbf193a24e75f12",
+            "title": "R.L. Kalathia & Co vs State Of Gujarat",
+            "score": 0.03009,
+            "decision_date": "2011-01-14",
+            "pdf_page": null
+          },
+          {
+            "rank": 3,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0054",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.02991,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          },
+          {
+            "rank": 4,
+            "chunk_id": "sc-abaf0e20b5b849c1::c0035",
+            "document_id": "sc-abaf0e20b5b849c1",
+            "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+            "score": 0.02988,
+            "decision_date": "2021-03-10",
+            "pdf_page": null
+          },
+          {
+            "rank": 5,
+            "chunk_id": "sc-ab2a746e4d3deaf9::c0072",
+            "document_id": "sc-ab2a746e4d3deaf9",
+            "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+            "score": 0.02914,
+            "decision_date": "2008-09-18",
+            "pdf_page": null
+          }
+        ]
+      }
+    ]
+  },
+  "sample_answers": {
+    "Q01": {
+      "sufficient_evidence": true,
+      "answer_text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [1] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [2] Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty. [3] 74 reasonable compensation not exceeding the penalty stipulated for. [4] There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach [5]",
+      "sentences": [
+        {
+          "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          "score": 0.7914,
+          "query_overlap": 0.5714,
+          "is_limiting_or_qualifying": false,
+          "rank": 2,
+          "chunk_id": "sc-26aa2adfaf277f30::c0009",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "offset_start": 7277,
+          "offset_end": 8269,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[1]"
+        },
+        {
+          "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+          "score": 0.7434,
+          "query_overlap": 0.5714,
+          "is_limiting_or_qualifying": false,
+          "rank": 4,
+          "chunk_id": "sc-26aa2adfaf277f30::c0010",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "offset_start": 8047,
+          "offset_end": 9126,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[2]"
+        },
+        {
+          "text": "Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty.",
+          "score": 0.7229,
+          "query_overlap": 0.5714,
+          "is_limiting_or_qualifying": false,
+          "rank": 6,
+          "chunk_id": "sc-796c056cd27c4167::c0036",
+          "document_id": "sc-796c056cd27c4167",
+          "title": "Fateh Chand vs Balkishan Das",
+          "decision_date": "1963-01-15",
+          "offset_start": 28970,
+          "offset_end": 30053,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[3]"
+        },
+        {
+          "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+          "score": 0.7086,
+          "query_overlap": 0.4286,
+          "is_limiting_or_qualifying": false,
+          "rank": 1,
+          "chunk_id": "sc-2438a5933b0f5db1::c0073",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "offset_start": 59798,
+          "offset_end": 60865,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[4]"
+        },
+        {
+          "text": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach",
+          "score": 0.5657,
+          "query_overlap": 0.2857,
+          "is_limiting_or_qualifying": true,
+          "rank": 2,
+          "chunk_id": "sc-26aa2adfaf277f30::c0009",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "offset_start": 7277,
+          "offset_end": 8269,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[5]"
+        }
+      ],
+      "limiting_evidence_included": true,
+      "method": "extractive_cited_qa_v1"
+    },
+    "Q03": {
+      "sufficient_evidence": true,
+      "answer_text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties. [1] Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties. [2] Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. [3] Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. [4] In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. [5]",
+      "sentences": [
+        {
+          "text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties.",
+          "score": 0.6745,
+          "query_overlap": 0.4545,
+          "is_limiting_or_qualifying": false,
+          "rank": 2,
+          "chunk_id": "sc-2438a5933b0f5db1::c0105",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "offset_start": 85511,
+          "offset_end": 86574,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[1]"
+        },
+        {
+          "text": "Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties.",
+          "score": 0.6175,
+          "query_overlap": 0.5455,
+          "is_limiting_or_qualifying": false,
+          "rank": 4,
+          "chunk_id": "sc-2438a5933b0f5db1::c0067",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "offset_start": 54977,
+          "offset_end": 56040,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[2]"
+        },
+        {
+          "text": "Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty.",
+          "score": 0.4627,
+          "query_overlap": 0.2727,
+          "is_limiting_or_qualifying": false,
+          "rank": 3,
+          "chunk_id": "sc-26aa2adfaf277f30::c0014",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "offset_start": 11316,
+          "offset_end": 12349,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[3]"
+        },
+        {
+          "text": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+          "score": 0.3718,
+          "query_overlap": 0.1818,
+          "is_limiting_or_qualifying": false,
+          "rank": 3,
+          "chunk_id": "sc-26aa2adfaf277f30::c0014",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "offset_start": 11316,
+          "offset_end": 12349,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[4]"
+        },
+        {
+          "text": "In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation.",
+          "score": 0.4618,
+          "query_overlap": 0.1818,
+          "is_limiting_or_qualifying": true,
+          "rank": 2,
+          "chunk_id": "sc-2438a5933b0f5db1::c0105",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "offset_start": 85511,
+          "offset_end": 86574,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[5]"
+        }
+      ],
+      "limiting_evidence_included": true,
+      "method": "extractive_cited_qa_v1"
+    },
+    "Q09": {
+      "sufficient_evidence": true,
+      "answer_text": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by way of penalty.] Exception.—When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein. [1] Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused [2] (Limited directly matching evidence found in the supplied sources.)",
+      "sentences": [
+        {
+          "text": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by way of penalty.] Exception.—When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein.",
+          "score": 0.4657,
+          "query_overlap": 0.2857,
+          "is_limiting_or_qualifying": true,
+          "rank": 2,
+          "chunk_id": "statute-contract-extract::c0016",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "offset_start": 12117,
+          "offset_end": 13204,
+          "pdf_page": 31,
+          "source_via": "hybrid",
+          "citation_label": "[1]"
+        },
+        {
+          "text": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused",
+          "score": 0.4471,
+          "query_overlap": 0.3571,
+          "is_limiting_or_qualifying": false,
+          "rank": 3,
+          "chunk_id": "statute-contract-extract::c0015",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "offset_start": 11352,
+          "offset_end": 12335,
+          "pdf_page": 31,
+          "source_via": "hybrid",
+          "citation_label": "[2]"
+        }
+      ],
+      "limiting_evidence_included": true,
+      "method": "extractive_cited_qa_v1"
+    },
+    "Q10": {
+      "sufficient_evidence": true,
+      "answer_text": "Consequently, this Court held that there could be no reference of any dispute to arbitration. [1] This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate. [2] without objection; (iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is “excepted” or excluded from arbitration); merits of the claims involved. [3] From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. [4] Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. [5]",
+      "sentences": [
+        {
+          "text": "Consequently, this Court held that there could be no reference of any dispute to arbitration.",
+          "score": 0.4576,
+          "query_overlap": 0.1176,
+          "is_limiting_or_qualifying": true,
+          "rank": 1,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "offset_start": 48804,
+          "offset_end": 49910,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[1]"
+        },
+        {
+          "text": "This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.",
+          "score": 0.4565,
+          "query_overlap": 0.1765,
+          "is_limiting_or_qualifying": false,
+          "rank": 1,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "offset_start": 48804,
+          "offset_end": 49910,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[2]"
+        },
+        {
+          "text": "without objection; (iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is “excepted” or excluded from arbitration); merits of the claims involved.",
+          "score": 0.4085,
+          "query_overlap": 0.1765,
+          "is_limiting_or_qualifying": true,
+          "rank": 4,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0035",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "offset_start": 29337,
+          "offset_end": 30405,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[3]"
+        },
+        {
+          "text": "From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed.",
+          "score": 0.3976,
+          "query_overlap": 0.1176,
+          "is_limiting_or_qualifying": true,
+          "rank": 2,
+          "chunk_id": "sc-efbf193a24e75f12::c0015",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "offset_start": 12219,
+          "offset_end": 13297,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[4]"
+        },
+        {
+          "text": "Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made.",
+          "score": 0.3673,
+          "query_overlap": 0.2353,
+          "is_limiting_or_qualifying": true,
+          "rank": 4,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0035",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "offset_start": 29337,
+          "offset_end": 30405,
+          "pdf_page": null,
+          "source_via": "hybrid",
+          "citation_label": "[5]"
+        }
+      ],
+      "limiting_evidence_included": true,
+      "method": "extractive_cited_qa_v1"
+    }
+  },
+  "graph_summary": {
+    "selected_record_count": 13,
+    "selected_document_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract",
+      "sc-796c056cd27c4167",
+      "sc-7e4e483983b04ca5",
+      "sc-2438a5933b0f5db1",
+      "sc-a2ed0c333c005b26",
+      "sc-74f1b1c23655d62b",
+      "sc-efbf193a24e75f12",
+      "sc-ab2a746e4d3deaf9",
+      "sc-8fcec41b4f558d04",
+      "sc-cda23a965265eca6",
+      "sc-abaf0e20b5b849c1"
+    ],
+    "statutory_extract_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ],
+    "node_count": 18,
+    "edge_count": 26,
+    "ambiguous_edge_count": 4,
+    "missing_metadata_docs": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ]
+  },
+  "graph_eval_3_cases": [
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "graph_off_metrics": {
+        "k": 5,
+        "overlap_threshold": 0.25,
+        "doc_top_k_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ],
+        "doc_ref_ids": [
+          "sc-796c056cd27c4167"
+        ],
+        "doc_recall_at_k": 1.0,
+        "doc_mrr_at_k": 0.3333,
+        "passage_matched_refs": 0,
+        "passage_total_refs": 1,
+        "passage_first_hit_rank": null,
+        "passage_recall_at_k": 0.0,
+        "passage_mrr_at_k": 0.0
+      },
+      "graph_on_metrics": {
+        "k": 5,
+        "overlap_threshold": 0.25,
+        "doc_top_k_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ],
+        "doc_ref_ids": [
+          "sc-796c056cd27c4167"
+        ],
+        "doc_recall_at_k": 1.0,
+        "doc_mrr_at_k": 0.3333,
+        "passage_matched_refs": 0,
+        "passage_total_refs": 1,
+        "passage_first_hit_rank": null,
+        "passage_recall_at_k": 0.0,
+        "passage_mrr_at_k": 0.0
+      },
+      "graph_off_answer": {
+        "sufficient_evidence": true,
+        "answer_text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [1] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [2] 74 reasonable compensation not exceeding the penalty stipulated for. [3] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [4] There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach [5]",
+        "sentences": [
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "score": 0.7914,
+            "query_overlap": 0.5714,
+            "is_limiting_or_qualifying": false,
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 7277,
+            "offset_end": 8269,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[1]"
+          },
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "score": 0.7434,
+            "query_overlap": 0.5714,
+            "is_limiting_or_qualifying": false,
+            "rank": 4,
+            "chunk_id": "sc-26aa2adfaf277f30::c0010",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 8047,
+            "offset_end": 9126,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[2]"
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "score": 0.7086,
+            "query_overlap": 0.4286,
+            "is_limiting_or_qualifying": false,
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 59798,
+            "offset_end": 60865,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[3]"
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "score": 0.7086,
+            "query_overlap": 0.4286,
+            "is_limiting_or_qualifying": false,
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 59798,
+            "offset_end": 60865,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[4]"
+          },
+          {
+            "text": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach",
+            "score": 0.5657,
+            "query_overlap": 0.2857,
+            "is_limiting_or_qualifying": true,
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 7277,
+            "offset_end": 8269,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[5]"
+          }
+        ],
+        "limiting_evidence_included": true,
+        "method": "extractive_cited_qa_v1"
+      },
+      "graph_on_answer": {
+        "sufficient_evidence": true,
+        "answer_text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. [1] Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. [2] 74 reasonable compensation not exceeding the penalty stipulated for. [3] In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. [4] There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach [5]",
+        "sentences": [
+          {
+            "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+            "score": 0.7914,
+            "query_overlap": 0.5714,
+            "is_limiting_or_qualifying": false,
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 7277,
+            "offset_end": 8269,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[1]"
+          },
+          {
+            "text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+            "score": 0.7314,
+            "query_overlap": 0.5714,
+            "is_limiting_or_qualifying": false,
+            "rank": 5,
+            "chunk_id": "sc-26aa2adfaf277f30::c0010",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 8047,
+            "offset_end": 9126,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[2]"
+          },
+          {
+            "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+            "score": 0.7086,
+            "query_overlap": 0.4286,
+            "is_limiting_or_qualifying": false,
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 59798,
+            "offset_end": 60865,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[3]"
+          },
+          {
+            "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case.",
+            "score": 0.7086,
+            "query_overlap": 0.4286,
+            "is_limiting_or_qualifying": false,
+            "rank": 1,
+            "chunk_id": "sc-2438a5933b0f5db1::c0073",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 59798,
+            "offset_end": 60865,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[4]"
+          },
+          {
+            "text": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach",
+            "score": 0.5657,
+            "query_overlap": 0.2857,
+            "is_limiting_or_qualifying": true,
+            "rank": 2,
+            "chunk_id": "sc-26aa2adfaf277f30::c0009",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 7277,
+            "offset_end": 8269,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[5]"
+          }
+        ],
+        "limiting_evidence_included": true,
+        "method": "extractive_cited_qa_v1"
+      },
+      "graph_trace": {
+        "seed_docs_in_graph": [
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167"
+        ],
+        "examined_paths": [
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S73 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S75 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": true,
+            "link_evidence": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ACA_1996#S7 --[defined_in]--> statute-arbitration-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ACA_1996#S7",
+            "target_doc_id": "statute-arbitration-extract",
+            "ambiguous_link": false,
+            "link_evidence": "policy and require to be adjudged void.\" Further, in Renusagar Power Co. Ltd. v. General Electric Co. [1994 Supp. (1) SCC 644], this Court considered Section 7(1) of the Arbitration (Protocol and Convention) Act, 1937 which inter alia provided that a foreign a",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_case]--> sc-796c056cd27c4167",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": null,
+            "target_doc_id": "sc-796c056cd27c4167",
+            "ambiguous_link": false,
+            "link_evidence": "the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "target_already_in_top5"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_case]--> sc-7e4e483983b04ca5",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": null,
+            "target_doc_id": "sc-7e4e483983b04ca5",
+            "ambiguous_link": false,
+            "link_evidence": "td. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 S",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "candidate_found",
+            "overlap_score": 0.5714,
+            "chunk_id": "sc-7e4e483983b04ca5::c0012"
+          },
+          {
+            "path": "sc-796c056cd27c4167 --[cites_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-796c056cd27c4167",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "er property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penal",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          }
+        ],
+        "skipped_by_filter": [
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S73 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S75 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": true,
+            "link_evidence": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ACA_1996#S7 --[defined_in]--> statute-arbitration-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ACA_1996#S7",
+            "target_doc_id": "statute-arbitration-extract",
+            "ambiguous_link": false,
+            "link_evidence": "policy and require to be adjudged void.\" Further, in Renusagar Power Co. Ltd. v. General Electric Co. [1994 Supp. (1) SCC 644], this Court considered Section 7(1) of the Arbitration (Protocol and Convention) Act, 1937 which inter alia provided that a foreign a",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-796c056cd27c4167 --[cites_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-796c056cd27c4167",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "er property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penal",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          }
+        ],
+        "injected_passages": [
+          {
+            "chunk_id": "sc-7e4e483983b04ca5::c0012",
+            "document_id": "sc-7e4e483983b04ca5",
+            "rel_score": 0.5714,
+            "path": "sc-2438a5933b0f5db1 --[cites_case]--> sc-7e4e483983b04ca5"
+          }
+        ],
+        "unsuccessful_or_blocked_count": 6
+      }
+    },
+    {
+      "query_id": "Q03",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "decision_date_to": "2005-12-31",
+        "document_type": null
+      },
+      "graph_off_metrics": {
+        "k": 5,
+        "overlap_threshold": 0.25,
+        "doc_top_k_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ],
+        "doc_ref_ids": [
+          "sc-2438a5933b0f5db1"
+        ],
+        "doc_recall_at_k": 1.0,
+        "doc_mrr_at_k": 1.0,
+        "passage_matched_refs": 1,
+        "passage_total_refs": 1,
+        "passage_first_hit_rank": 2,
+        "passage_recall_at_k": 1.0,
+        "passage_mrr_at_k": 0.5
+      },
+      "graph_on_metrics": {
+        "k": 5,
+        "overlap_threshold": 0.25,
+        "doc_top_k_ids": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5",
+          "sc-796c056cd27c4167"
+        ],
+        "doc_ref_ids": [
+          "sc-2438a5933b0f5db1"
+        ],
+        "doc_recall_at_k": 1.0,
+        "doc_mrr_at_k": 1.0,
+        "passage_matched_refs": 1,
+        "passage_total_refs": 1,
+        "passage_first_hit_rank": 2,
+        "passage_recall_at_k": 1.0,
+        "passage_mrr_at_k": 0.5
+      },
+      "graph_off_answer": {
+        "sufficient_evidence": true,
+        "answer_text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties. [1] Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties. [2] Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. [3] Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. [4] In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. [5]",
+        "sentences": [
+          {
+            "text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties.",
+            "score": 0.6745,
+            "query_overlap": 0.4545,
+            "is_limiting_or_qualifying": false,
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 85511,
+            "offset_end": 86574,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[1]"
+          },
+          {
+            "text": "Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties.",
+            "score": 0.6175,
+            "query_overlap": 0.5455,
+            "is_limiting_or_qualifying": false,
+            "rank": 4,
+            "chunk_id": "sc-2438a5933b0f5db1::c0067",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 54977,
+            "offset_end": 56040,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[2]"
+          },
+          {
+            "text": "Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty.",
+            "score": 0.4627,
+            "query_overlap": 0.2727,
+            "is_limiting_or_qualifying": false,
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 11316,
+            "offset_end": 12349,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[3]"
+          },
+          {
+            "text": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+            "score": 0.3718,
+            "query_overlap": 0.1818,
+            "is_limiting_or_qualifying": false,
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 11316,
+            "offset_end": 12349,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[4]"
+          },
+          {
+            "text": "In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation.",
+            "score": 0.4618,
+            "query_overlap": 0.1818,
+            "is_limiting_or_qualifying": true,
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 85511,
+            "offset_end": 86574,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[5]"
+          }
+        ],
+        "limiting_evidence_included": true,
+        "method": "extractive_cited_qa_v1"
+      },
+      "graph_on_answer": {
+        "sufficient_evidence": true,
+        "answer_text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties. [1] Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties. [2] Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. [3] Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. [4] In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. [5]",
+        "sentences": [
+          {
+            "text": "It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties.",
+            "score": 0.6745,
+            "query_overlap": 0.4545,
+            "is_limiting_or_qualifying": false,
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 85511,
+            "offset_end": 86574,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[1]"
+          },
+          {
+            "text": "Not only this, it was also agreed that:- (a) liquidated damages for delay in supplies will be recovered by paying authority from the bill for payment of cost of material submitted by the contractor; (b) liquidated damages were not by way of penalty and it was agreed to be genuine, pre-estimate of damages duly agreed by the parties; (c) This pre-estimate of liquidated damages is not assailed by the respondent as unreasonable assessment of damages by the parties.",
+            "score": 0.6055,
+            "query_overlap": 0.5455,
+            "is_limiting_or_qualifying": false,
+            "rank": 5,
+            "chunk_id": "sc-2438a5933b0f5db1::c0067",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 54977,
+            "offset_end": 56040,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[2]"
+          },
+          {
+            "text": "Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty.",
+            "score": 0.4627,
+            "query_overlap": 0.2727,
+            "is_limiting_or_qualifying": false,
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 11316,
+            "offset_end": 12349,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[3]"
+          },
+          {
+            "text": "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+            "score": 0.3718,
+            "query_overlap": 0.1818,
+            "is_limiting_or_qualifying": false,
+            "rank": 3,
+            "chunk_id": "sc-26aa2adfaf277f30::c0014",
+            "document_id": "sc-26aa2adfaf277f30",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "decision_date": "1969-08-19",
+            "offset_start": 11316,
+            "offset_end": 12349,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[4]"
+          },
+          {
+            "text": "In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation.",
+            "score": 0.4618,
+            "query_overlap": 0.1818,
+            "is_limiting_or_qualifying": true,
+            "rank": 2,
+            "chunk_id": "sc-2438a5933b0f5db1::c0105",
+            "document_id": "sc-2438a5933b0f5db1",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "decision_date": "2003-04-17",
+            "offset_start": 85511,
+            "offset_end": 86574,
+            "pdf_page": null,
+            "source_via": "hybrid",
+            "citation_label": "[5]"
+          }
+        ],
+        "limiting_evidence_included": true,
+        "method": "extractive_cited_qa_v1"
+      },
+      "graph_trace": {
+        "seed_docs_in_graph": [
+          "sc-2438a5933b0f5db1"
+        ],
+        "examined_paths": [
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S73 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S75 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": true,
+            "link_evidence": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ACA_1996#S7 --[defined_in]--> statute-arbitration-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ACA_1996#S7",
+            "target_doc_id": "statute-arbitration-extract",
+            "ambiguous_link": false,
+            "link_evidence": "policy and require to be adjudged void.\" Further, in Renusagar Power Co. Ltd. v. General Electric Co. [1994 Supp. (1) SCC 644], this Court considered Section 7(1) of the Arbitration (Protocol and Convention) Act, 1937 which inter alia provided that a foreign a",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata",
+            "outcome": "blocked_by_filter:missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_case]--> sc-796c056cd27c4167",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": null,
+            "target_doc_id": "sc-796c056cd27c4167",
+            "ambiguous_link": false,
+            "link_evidence": "the Indian Contract Act in Sir Chunilal V. Mehta & Sons Ltd. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "no_new_relevant_chunk",
+            "overlap_score": 0.4545
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_case]--> sc-7e4e483983b04ca5",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": null,
+            "target_doc_id": "sc-7e4e483983b04ca5",
+            "ambiguous_link": false,
+            "link_evidence": "td. v. The Century Spinning and Manufacturing Co. Ltd. [1962 Supp. ([3) SCR 549], Fateh Chand v. Balkishan Das] [(1964) 1 SCR 515 at 526], [Maula Bux v. Union of India] [([1969) 2 SCC 554] Union of India v. Rampur Distillery and Chemical Co. Ltd.] [([1973) 1 S",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "candidate_found",
+            "overlap_score": 0.3636,
+            "chunk_id": "sc-7e4e483983b04ca5::c0004"
+          }
+        ],
+        "skipped_by_filter": [
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S73 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ICA_1872#S75 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": true,
+            "link_evidence": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          },
+          {
+            "path": "sc-2438a5933b0f5db1 --[cites_section]--> STATUTE_SEC:ACA_1996#S7 --[defined_in]--> statute-arbitration-extract",
+            "seed_doc_id": "sc-2438a5933b0f5db1",
+            "intermediate_node": "STATUTE_SEC:ACA_1996#S7",
+            "target_doc_id": "statute-arbitration-extract",
+            "ambiguous_link": false,
+            "link_evidence": "policy and require to be adjudged void.\" Further, in Renusagar Power Co. Ltd. v. General Electric Co. [1994 Supp. (1) SCC 644], this Court considered Section 7(1) of the Arbitration (Protocol and Convention) Act, 1937 which inter alia provided that a foreign a",
+            "filter_passed": false,
+            "filter_reason": "missing_court_metadata"
+          }
+        ],
+        "injected_passages": [
+          {
+            "chunk_id": "sc-7e4e483983b04ca5::c0004",
+            "document_id": "sc-7e4e483983b04ca5",
+            "rel_score": 0.3636,
+            "path": "sc-2438a5933b0f5db1 --[cites_case]--> sc-7e4e483983b04ca5"
+          }
+        ],
+        "unsuccessful_or_blocked_count": 5
+      }
+    },
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "filters": {
+        "court": null,
+        "decision_date_to": null,
+        "document_type": "statutory_extract"
+      },
+      "graph_off_metrics": {
+        "k": 5,
+        "overlap_threshold": 0.25,
+        "doc_top_k_ids": [
+          "statute-contract-extract",
+          "statute-limitation-extract"
+        ],
+        "doc_ref_ids": [
+          "statute-contract-extract"
+        ],
+        "doc_recall_at_k": 1.0,
+        "doc_mrr_at_k": 1.0,
+        "passage_matched_refs": 1,
+        "passage_total_refs": 1,
+        "passage_first_hit_rank": 2,
+        "passage_recall_at_k": 1.0,
+        "passage_mrr_at_k": 0.5
+      },
+      "graph_on_metrics": {
+        "k": 5,
+        "overlap_threshold": 0.25,
+        "doc_top_k_ids": [
+          "statute-contract-extract",
+          "statute-limitation-extract"
+        ],
+        "doc_ref_ids": [
+          "statute-contract-extract"
+        ],
+        "doc_recall_at_k": 1.0,
+        "doc_mrr_at_k": 1.0,
+        "passage_matched_refs": 1,
+        "passage_total_refs": 1,
+        "passage_first_hit_rank": 2,
+        "passage_recall_at_k": 1.0,
+        "passage_mrr_at_k": 0.5
+      },
+      "graph_off_answer": {
+        "sufficient_evidence": true,
+        "answer_text": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by way of penalty.] Exception.—When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein. [1] Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused [2] (Limited directly matching evidence found in the supplied sources.)",
+        "sentences": [
+          {
+            "text": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by way of penalty.] Exception.—When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein.",
+            "score": 0.4657,
+            "query_overlap": 0.2857,
+            "is_limiting_or_qualifying": true,
+            "rank": 2,
+            "chunk_id": "statute-contract-extract::c0016",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "decision_date": null,
+            "offset_start": 12117,
+            "offset_end": 13204,
+            "pdf_page": 31,
+            "source_via": "hybrid",
+            "citation_label": "[1]"
+          },
+          {
+            "text": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused",
+            "score": 0.4471,
+            "query_overlap": 0.3571,
+            "is_limiting_or_qualifying": false,
+            "rank": 3,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "decision_date": null,
+            "offset_start": 11352,
+            "offset_end": 12335,
+            "pdf_page": 31,
+            "source_via": "hybrid",
+            "citation_label": "[2]"
+          }
+        ],
+        "limiting_evidence_included": true,
+        "method": "extractive_cited_qa_v1"
+      },
+      "graph_on_answer": {
+        "sufficient_evidence": true,
+        "answer_text": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by way of penalty.] Exception.—When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein. [1] Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused [2] (Limited directly matching evidence found in the supplied sources.)",
+        "sentences": [
+          {
+            "text": "Explanation.—A stipulation for increased interest from the date of default may be a stipulation by way of penalty.] Exception.—When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein.",
+            "score": 0.4657,
+            "query_overlap": 0.2857,
+            "is_limiting_or_qualifying": true,
+            "rank": 2,
+            "chunk_id": "statute-contract-extract::c0016",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "decision_date": null,
+            "offset_start": 12117,
+            "offset_end": 13204,
+            "pdf_page": 31,
+            "source_via": "hybrid",
+            "citation_label": "[1]"
+          },
+          {
+            "text": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused",
+            "score": 0.4471,
+            "query_overlap": 0.3571,
+            "is_limiting_or_qualifying": false,
+            "rank": 3,
+            "chunk_id": "statute-contract-extract::c0015",
+            "document_id": "statute-contract-extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "decision_date": null,
+            "offset_start": 11352,
+            "offset_end": 12335,
+            "pdf_page": 31,
+            "source_via": "hybrid",
+            "citation_label": "[2]"
+          }
+        ],
+        "limiting_evidence_included": true,
+        "method": "extractive_cited_qa_v1"
+      },
+      "graph_trace": {
+        "seed_docs_in_graph": [
+          "statute-contract-extract"
+        ],
+        "examined_paths": [
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S73 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him there",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "already_in_base_results",
+            "overlap_score": 0.2857
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, t",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "already_in_base_results",
+            "overlap_score": 0.7786
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S75 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully \nrescinds a contract is entitled to compensation for any damage which he has sustained through the  \nnon-fulfilment of the contract. \nIllustration \nA, a singer, contract",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "already_in_base_results",
+            "overlap_score": 0.3571
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S72 --[defined_in]--> statute-contract-extract",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S72",
+            "target_doc_id": "statute-contract-extract",
+            "ambiguous_link": false,
+            "link_evidence": "72. Liability of person to whom money is paid, or thing delivered, by mistake or under \ncoercion.—A person to whom money has been paid, or anything delivered, by mistake or under coercion, \nmust repay or return it. \nIllustrations \n(a)A and B jointly owe 100 ru",
+            "filter_passed": true,
+            "filter_reason": null,
+            "outcome": "already_in_base_results",
+            "overlap_score": 0.1429
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S73 <--[cites_section]-- sc-2438a5933b0f5db1",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "sc-2438a5933b0f5db1",
+            "ambiguous_link": false,
+            "link_evidence": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S73 <--[cites_section]-- sc-a2ed0c333c005b26",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "sc-a2ed0c333c005b26",
+            "ambiguous_link": false,
+            "link_evidence": "tion is unreasonable or is by way of penalty, party who has committed the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act.\n\n(3) Section 74 is to be read along with Section 73 and, therefore, in every c",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-796c056cd27c4167",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-796c056cd27c4167",
+            "ambiguous_link": false,
+            "link_evidence": "er property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penal",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-7e4e483983b04ca5",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-7e4e483983b04ca5",
+            "ambiguous_link": false,
+            "link_evidence": "the view that the forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited was not unreasonable s. 74 of the Contract Act had no. application and that the deposits so made could be regarded as earnest money",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-2438a5933b0f5db1",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-2438a5933b0f5db1",
+            "ambiguous_link": false,
+            "link_evidence": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-a2ed0c333c005b26",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-a2ed0c333c005b26",
+            "ambiguous_link": false,
+            "link_evidence": "ld of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the prope",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S75 <--[cites_section]-- sc-2438a5933b0f5db1",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "sc-2438a5933b0f5db1",
+            "ambiguous_link": true,
+            "link_evidence": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch",
+            "outcome": "blocked_by_filter:document_type_mismatch"
+          }
+        ],
+        "skipped_by_filter": [
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S73 <--[cites_section]-- sc-2438a5933b0f5db1",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "sc-2438a5933b0f5db1",
+            "ambiguous_link": false,
+            "link_evidence": "the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S73 <--[cites_section]-- sc-a2ed0c333c005b26",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S73",
+            "target_doc_id": "sc-a2ed0c333c005b26",
+            "ambiguous_link": false,
+            "link_evidence": "tion is unreasonable or is by way of penalty, party who has committed the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act.\n\n(3) Section 74 is to be read along with Section 73 and, therefore, in every c",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-796c056cd27c4167",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-796c056cd27c4167",
+            "ambiguous_link": false,
+            "link_evidence": "er property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penal",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-7e4e483983b04ca5",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-7e4e483983b04ca5",
+            "ambiguous_link": false,
+            "link_evidence": "the view that the forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited was not unreasonable s. 74 of the Contract Act had no. application and that the deposits so made could be regarded as earnest money",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-2438a5933b0f5db1",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-2438a5933b0f5db1",
+            "ambiguous_link": false,
+            "link_evidence": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the los",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S74 <--[cites_section]-- sc-a2ed0c333c005b26",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S74",
+            "target_doc_id": "sc-a2ed0c333c005b26",
+            "ambiguous_link": false,
+            "link_evidence": "ld of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.\n\n30. We now come to the reasoning which involves Section 74 of the Contract Act. The Division Bench held: \"38. The learned Single Judge has held that the prope",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          },
+          {
+            "path": "statute-contract-extract --[defines_section]--> STATUTE_SEC:ICA_1872#S75 <--[cites_section]-- sc-2438a5933b0f5db1",
+            "seed_doc_id": "statute-contract-extract",
+            "intermediate_node": "STATUTE_SEC:ICA_1872#S75",
+            "target_doc_id": "sc-2438a5933b0f5db1",
+            "ambiguous_link": true,
+            "link_evidence": "award is in conflict with the public policy of India if the making of the award was induced or affected by fraud or corruption or was in violation of Section 75 or Section 81.\" For our purpose, it is not necessary to refer to the scope of self explanatory Clau",
+            "filter_passed": false,
+            "filter_reason": "document_type_mismatch"
+          }
+        ],
+        "injected_passages": [],
+        "unsuccessful_or_blocked_count": 11
+      }
+    }
+  ],
+  "graph_avg": {
+    "graph_off": {
+      "doc_recall_at_5": 1.0,
+      "doc_mrr_at_5": 0.7778,
+      "passage_recall_at_5": 0.6667,
+      "passage_mrr_at_5": 0.3333
+    },
+    "graph_on": {
+      "doc_recall_at_5": 1.0,
+      "doc_mrr_at_5": 0.7778,
+      "passage_recall_at_5": 0.6667,
+      "passage_mrr_at_5": 0.3333
+    }
+  }
+}

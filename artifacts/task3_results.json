@@ -1,0 +1,2780 @@
+{
+  "method_reference": "Burges et al. (2005), Learning to Rank using Gradient Descent (RankNet), ICML; compared against pointwise Binary Cross-Entropy (BCE).",
+  "ablation_single_change": "Training objective: pointwise_bce vs pairwise_ranknet (identical 10 features, 80 checked pairs, 12/4 family split, optimizer, lr=0.1, epochs=300, seed=42).",
+  "feature_names": [
+    "dense_cosine",
+    "lexical_recall",
+    "lexical_precision",
+    "tf_density",
+    "bigram_recall",
+    "first_hit_position",
+    "section_number_match",
+    "holding_cue_density",
+    "bm25_log_norm",
+    "dense_x_lexical"
+  ],
+  "validation_logs": {
+    "pointwise_bce": [
+      {
+        "l2_reg": 1.0,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.54842,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      },
+      {
+        "l2_reg": 0.2,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.45424,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      },
+      {
+        "l2_reg": 0.05,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.39245,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      },
+      {
+        "l2_reg": 0.01,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.35192,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      }
+    ],
+    "pairwise_ranknet": [
+      {
+        "l2_reg": 1.0,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.39145,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      },
+      {
+        "l2_reg": 0.2,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.2474,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      },
+      {
+        "l2_reg": 0.05,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.15839,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      },
+      {
+        "l2_reg": 0.01,
+        "val_mrr_at_5": 1.0,
+        "val_recall_at_5": 1.0,
+        "final_train_loss": 0.09494,
+        "per_question": {
+          "VQ01": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ02": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ03": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          },
+          "VQ04": {
+            "mrr_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "n_passages": 5,
+            "n_pos": 2
+          }
+        }
+      }
+    ]
+  },
+  "validation_selected_model": "pairwise_ranknet",
+  "public_eval_summary": {
+    "hybrid": {
+      "doc_recall_at_5": 1.0,
+      "doc_mrr_at_5": 0.8583,
+      "passage_recall_at_5": 0.6,
+      "passage_mrr_at_5": 0.5
+    },
+    "pointwise_bce": {
+      "doc_recall_at_5": 0.95,
+      "doc_mrr_at_5": 0.8167,
+      "passage_recall_at_5": 0.6,
+      "passage_mrr_at_5": 0.55
+    },
+    "pairwise_ranknet": {
+      "doc_recall_at_5": 0.95,
+      "doc_mrr_at_5": 0.8333,
+      "passage_recall_at_5": 0.6,
+      "passage_mrr_at_5": 0.55
+    }
+  },
+  "public_eval_per_query": {
+    "hybrid": [
+      {
+        "query_id": "Q01",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-796c056cd27c4167"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.3333,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.25,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-efbf193a24e75f12",
+          "sc-efbf193a24e75f12",
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-71a194b827fe7b96",
+            "sc-f779aac6b4d00d4a",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-d49d61fc4803b680",
+          "sc-d49d61fc4803b680",
+          "sc-4c4284c9c3e39208"
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-2a0201a6338e4e2f",
+            "sc-cda23a965265eca6",
+            "sc-ab2a746e4d3deaf9",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-eca0bff456758075",
+            "sc-bec88fc1a11ac879",
+            "sc-fd3ffa5f4f8b0112"
+          ],
+          "doc_ref_ids": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-03d72be4fab2889e"
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-cda23a965265eca6",
+            "sc-2438a5933b0f5db1",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-cda23a965265eca6"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6"
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract"
+          ],
+          "doc_ref_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract"
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 2,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      }
+    ],
+    "pointwise_bce": [
+      {
+        "query_id": "Q01",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-796c056cd27c4167"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.5,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1"
+        ],
+        "top5_scores": [
+          0.2274,
+          -0.1682,
+          -0.2396,
+          -0.2578,
+          -0.3777
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.3333,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1"
+        ],
+        "top5_scores": [
+          0.2196,
+          -0.0056,
+          -0.0594,
+          -0.0651,
+          -0.0815
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30"
+        ],
+        "top5_scores": [
+          0.2352,
+          -0.0296,
+          -0.0778,
+          -0.1955,
+          -0.3353
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-efbf193a24e75f12",
+          "sc-efbf193a24e75f12",
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-ab2a746e4d3deaf9"
+        ],
+        "top5_scores": [
+          0.2461,
+          -0.1177,
+          -0.2054,
+          -0.2216,
+          -0.4185
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6",
+            "sc-71a194b827fe7b96",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-d49d61fc4803b680"
+        ],
+        "top5_scores": [
+          0.3002,
+          -0.4153,
+          -0.4258,
+          -0.4719,
+          -0.5169
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680",
+            "sc-2a0201a6338e4e2f",
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1"
+        ],
+        "top5_scores": [
+          0.5196,
+          0.4541,
+          0.0444,
+          -0.043,
+          -0.3032
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-eca0bff456758075",
+            "sc-c99fe723734e332b",
+            "sc-fd3ffa5f4f8b0112"
+          ],
+          "doc_ref_ids": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04"
+        ],
+        "top5_scores": [
+          -0.1885,
+          -0.3185,
+          -0.4351,
+          -0.6307,
+          -0.655
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-cda23a965265eca6"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6"
+        ],
+        "top5_scores": [
+          -0.0787,
+          -0.7177,
+          -0.7332,
+          -0.801,
+          -0.8526
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract"
+          ],
+          "doc_ref_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract"
+        ],
+        "top5_scores": [
+          -0.7201,
+          -0.849,
+          -0.8555,
+          -0.9003,
+          -0.9376
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 0.5,
+          "doc_mrr_at_k": 0.3333,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 2,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-d49d61fc4803b680",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1"
+        ],
+        "top5_scores": [
+          -0.6472,
+          -0.6757,
+          -0.76,
+          -0.7979,
+          -0.8528
+        ]
+      }
+    ],
+    "pairwise_ranknet": [
+      {
+        "query_id": "Q01",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-796c056cd27c4167"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.5,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 2,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 0.5
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1"
+        ],
+        "top5_scores": [
+          0.7973,
+          0.3032,
+          0.2593,
+          0.2071,
+          0.1825
+        ]
+      },
+      {
+        "query_id": "Q02",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167"
+          ],
+          "doc_ref_ids": [
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 0.5,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1"
+        ],
+        "top5_scores": [
+          0.7685,
+          0.4858,
+          0.465,
+          0.4623,
+          0.339
+        ]
+      },
+      {
+        "query_id": "Q03",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_ref_ids": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30"
+        ],
+        "top5_scores": [
+          0.7998,
+          0.4619,
+          0.4414,
+          0.3943,
+          0.1577
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-efbf193a24e75f12",
+          "sc-efbf193a24e75f12",
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-ab2a746e4d3deaf9"
+        ],
+        "top5_scores": [
+          0.7589,
+          0.3341,
+          0.3228,
+          0.178,
+          -0.0076
+        ]
+      },
+      {
+        "query_id": "Q05",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-cda23a965265eca6",
+            "sc-d49d61fc4803b680",
+            "sc-71a194b827fe7b96",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_ref_ids": [
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-4c4284c9c3e39208",
+          "sc-cda23a965265eca6"
+        ],
+        "top5_scores": [
+          0.8226,
+          -0.009,
+          -0.0426,
+          -0.0589,
+          -0.124
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680",
+            "sc-2a0201a6338e4e2f",
+            "sc-f779aac6b4d00d4a",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1"
+        ],
+        "top5_scores": [
+          1.1606,
+          1.1018,
+          0.7195,
+          0.5216,
+          0.1447
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-eca0bff456758075",
+            "sc-c99fe723734e332b",
+            "sc-fd3ffa5f4f8b0112"
+          ],
+          "doc_ref_ids": [
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04",
+          "sc-8fcec41b4f558d04"
+        ],
+        "top5_scores": [
+          0.3446,
+          0.2417,
+          0.0626,
+          0.0334,
+          -0.065
+        ]
+      },
+      {
+        "query_id": "Q08",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_ref_ids": [
+            "sc-cda23a965265eca6"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6",
+          "sc-cda23a965265eca6"
+        ],
+        "top5_scores": [
+          0.3959,
+          -0.2613,
+          -0.3444,
+          -0.4456,
+          -0.449
+        ]
+      },
+      {
+        "query_id": "Q09",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract"
+          ],
+          "doc_ref_ids": [
+            "statute-contract-extract"
+          ],
+          "doc_recall_at_k": 1.0,
+          "doc_mrr_at_k": 1.0,
+          "passage_matched_refs": 1,
+          "passage_total_refs": 1,
+          "passage_first_hit_rank": 1,
+          "passage_recall_at_k": 1.0,
+          "passage_mrr_at_k": 1.0
+        },
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract",
+          "statute-contract-extract"
+        ],
+        "top5_scores": [
+          -0.3534,
+          -0.5426,
+          -0.6021,
+          -0.6064,
+          -0.647
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "pool_size": 20,
+        "metrics": {
+          "k": 5,
+          "overlap_threshold": 0.25,
+          "doc_top_k_ids": [
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-cda23a965265eca6"
+          ],
+          "doc_ref_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall_at_k": 0.5,
+          "doc_mrr_at_k": 0.3333,
+          "passage_matched_refs": 0,
+          "passage_total_refs": 2,
+          "passage_first_hit_rank": null,
+          "passage_recall_at_k": 0.0,
+          "passage_mrr_at_k": 0.0
+        },
+        "top5_docs": [
+          "sc-d49d61fc4803b680",
+          "sc-2438a5933b0f5db1",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1",
+          "sc-abaf0e20b5b849c1"
+        ],
+        "top5_scores": [
+          -0.2319,
+          -0.329,
+          -0.3968,
+          -0.4998,
+          -0.5438
+        ]
+      }
+    ]
+  },
+  "reranked_top5_preview": {
+    "Q01": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.2274,
+          "chunk_id": "sc-2438a5933b0f5db1::c0073",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 59798,
+          "offset_end": 60865,
+          "text": "to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of pe"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 9,
+          "reranker_score": -0.1682,
+          "chunk_id": "sc-796c056cd27c4167::c0029",
+          "document_id": "sc-796c056cd27c4167",
+          "title": "Fateh Chand vs Balkishan Das",
+          "decision_date": "1963-01-15",
+          "pdf_page": null,
+          "offset_start": 23315,
+          "offset_end": 24393,
+          "text": "penalty. We are in the present case not concerned to decide whether a covenant of forfeiture of deposit for due performance of a contract falls within the first class. The measure of damages in the case of breach of a stipulation by way of penalty is by s. 74 reasonable compensation not exceeding the penalty stipulated"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": -0.2396,
+          "chunk_id": "sc-26aa2adfaf277f30::c0009",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 7277,
+          "offset_end": 8269,
+          "text": "law in view of the judgment of this Court in Fat eh Chand's case. This Court observed at p. 526: Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by "
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 7,
+          "reranker_score": -0.2578,
+          "chunk_id": "sc-2438a5933b0f5db1::c0099",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 80619,
+          "offset_end": 81675,
+          "text": "This Section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia [relevant for the present case] provides that when a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, the party complaining of breach is entitled, wheth"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 5,
+          "reranker_score": -0.3777,
+          "chunk_id": "sc-2438a5933b0f5db1::c0098",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 79801,
+          "offset_end": 80839,
+          "text": "contract between the parties, it is required to refund the amount deducted by way of liquidated damages from the specified amount payable to the respondent. It is apparent from the aforesaid reasoning recorded by the arbitral tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the rati"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.7973,
+          "chunk_id": "sc-2438a5933b0f5db1::c0073",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 59798,
+          "offset_end": 60865,
+          "text": "to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of pe"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 9,
+          "reranker_score": 0.3032,
+          "chunk_id": "sc-796c056cd27c4167::c0029",
+          "document_id": "sc-796c056cd27c4167",
+          "title": "Fateh Chand vs Balkishan Das",
+          "decision_date": "1963-01-15",
+          "pdf_page": null,
+          "offset_start": 23315,
+          "offset_end": 24393,
+          "text": "penalty. We are in the present case not concerned to decide whether a covenant of forfeiture of deposit for due performance of a contract falls within the first class. The measure of damages in the case of breach of a stipulation by way of penalty is by s. 74 reasonable compensation not exceeding the penalty stipulated"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": 0.2593,
+          "chunk_id": "sc-26aa2adfaf277f30::c0009",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 7277,
+          "offset_end": 8269,
+          "text": "law in view of the judgment of this Court in Fat eh Chand's case. This Court observed at p. 526: Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by "
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 7,
+          "reranker_score": 0.2071,
+          "chunk_id": "sc-2438a5933b0f5db1::c0099",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 80619,
+          "offset_end": 81675,
+          "text": "This Section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia [relevant for the present case] provides that when a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, the party complaining of breach is entitled, wheth"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 5,
+          "reranker_score": 0.1825,
+          "chunk_id": "sc-2438a5933b0f5db1::c0098",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 79801,
+          "offset_end": 80839,
+          "text": "contract between the parties, it is required to refund the amount deducted by way of liquidated damages from the specified amount payable to the respondent. It is apparent from the aforesaid reasoning recorded by the arbitral tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the rati"
+        }
+      ]
+    },
+    "Q02": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 2,
+          "reranker_score": 0.2196,
+          "chunk_id": "sc-26aa2adfaf277f30::c0014",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 11316,
+          "offset_end": 12349,
+          "text": "and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contr"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 4,
+          "reranker_score": -0.0056,
+          "chunk_id": "sc-796c056cd27c4167::c0037",
+          "document_id": "sc-796c056cd27c4167",
+          "title": "Fateh Chand vs Balkishan Das",
+          "decision_date": "1963-01-15",
+          "pdf_page": null,
+          "offset_start": 29823,
+          "offset_end": 30848,
+          "text": "the amount named or penalty stipulated. The jurisdiction of the court, is not determined by the accidental circumstance of the party in default being a plaintiff or a defendant in a suit. Use of the expression \"to receive from the party who has broken the contract\" does not predicate that the jurisdiction of the court "
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 5,
+          "reranker_score": -0.0594,
+          "chunk_id": "sc-7e4e483983b04ca5::c0019",
+          "document_id": "sc-7e4e483983b04ca5",
+          "title": "Maula Bux vs Union Of India",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 15398,
+          "offset_end": 16410,
+          "text": "1. (2) I.L.R. 33 All. 166.\n\n(3) I.L.R. 41 All. 324. (4) I.D. 19 All. 490. case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different class"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 3,
+          "reranker_score": -0.0651,
+          "chunk_id": "sc-2438a5933b0f5db1::c0099",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 80619,
+          "offset_end": 81675,
+          "text": "This Section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia [relevant for the present case] provides that when a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, the party complaining of breach is entitled, wheth"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 8,
+          "reranker_score": -0.0815,
+          "chunk_id": "sc-2438a5933b0f5db1::c0095",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 77363,
+          "offset_end": 78438,
+          "text": "recover the stipulated liquidated damages as it has failed to establish that it has suffered any loss is erroneous on the face of it? The arbitral tribunal after considering the decisions rendered by this Court in the cases of [Fateh Chand, Maula Bux and Rampur Distillery] (supra) arrived at the conclusion that \"in vie"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 2,
+          "reranker_score": 0.7685,
+          "chunk_id": "sc-26aa2adfaf277f30::c0014",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 11316,
+          "offset_end": 12349,
+          "text": "and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contr"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 5,
+          "reranker_score": 0.4858,
+          "chunk_id": "sc-7e4e483983b04ca5::c0019",
+          "document_id": "sc-7e4e483983b04ca5",
+          "title": "Maula Bux vs Union Of India",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 15398,
+          "offset_end": 16410,
+          "text": "1. (2) I.L.R. 33 All. 166.\n\n(3) I.L.R. 41 All. 324. (4) I.D. 19 All. 490. case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different class"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 8,
+          "reranker_score": 0.465,
+          "chunk_id": "sc-2438a5933b0f5db1::c0095",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 77363,
+          "offset_end": 78438,
+          "text": "recover the stipulated liquidated damages as it has failed to establish that it has suffered any loss is erroneous on the face of it? The arbitral tribunal after considering the decisions rendered by this Court in the cases of [Fateh Chand, Maula Bux and Rampur Distillery] (supra) arrived at the conclusion that \"in vie"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 4,
+          "reranker_score": 0.4623,
+          "chunk_id": "sc-796c056cd27c4167::c0037",
+          "document_id": "sc-796c056cd27c4167",
+          "title": "Fateh Chand vs Balkishan Das",
+          "decision_date": "1963-01-15",
+          "pdf_page": null,
+          "offset_start": 29823,
+          "offset_end": 30848,
+          "text": "the amount named or penalty stipulated. The jurisdiction of the court, is not determined by the accidental circumstance of the party in default being a plaintiff or a defendant in a suit. Use of the expression \"to receive from the party who has broken the contract\" does not predicate that the jurisdiction of the court "
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 3,
+          "reranker_score": 0.339,
+          "chunk_id": "sc-2438a5933b0f5db1::c0099",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 80619,
+          "offset_end": 81675,
+          "text": "This Section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia [relevant for the present case] provides that when a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, the party complaining of breach is entitled, wheth"
+        }
+      ]
+    },
+    "Q03": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 2,
+          "reranker_score": 0.2352,
+          "chunk_id": "sc-2438a5933b0f5db1::c0105",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 85511,
+          "offset_end": 86574,
+          "text": "or damage which the parties suffer because of the breach thereof. In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be aga"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 4,
+          "reranker_score": -0.0296,
+          "chunk_id": "sc-2438a5933b0f5db1::c0067",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 54977,
+          "offset_end": 56040,
+          "text": "the contractor fails to deliver the stores within the stipulated time, appellant will be entitled to recover from the contractor, as agreed, liquidated damages equivalent to 1% of the contract price of the whole unit per week for such delay. Such recovery of liquidated damage could be at the most up to 10% of the contr"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 1,
+          "reranker_score": -0.0778,
+          "chunk_id": "sc-2438a5933b0f5db1::c0107",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 87188,
+          "offset_end": 88214,
+          "text": "it is held that such estimate of damages/compensation is unreasonable or is by way of penalty, party who has committed the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act.\n\n(3) Section 74 is to be read along with Section 73 and, therefore, in every case of brea"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 17,
+          "reranker_score": -0.1955,
+          "chunk_id": "sc-2438a5933b0f5db1::c0115",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 93694,
+          "offset_end": 94736,
+          "text": "to say, if it is contrary to:- (a) fundamental policy of Indian law; (b) the interest of India; or (c) justice or morality, or (d) if it is patently illegal.\n\n(4) It could be challenged:- (a) as provided under Section 13(5); and (b) Section 16(6) of the Act. B. (1) The impugned award requires to be set aside mainly on "
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 3,
+          "reranker_score": -0.3353,
+          "chunk_id": "sc-26aa2adfaf277f30::c0014",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 11316,
+          "offset_end": 12349,
+          "text": "and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contr"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 2,
+          "reranker_score": 0.7998,
+          "chunk_id": "sc-2438a5933b0f5db1::c0105",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 85511,
+          "offset_end": 86574,
+          "text": "or damage which the parties suffer because of the breach thereof. In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be aga"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 4,
+          "reranker_score": 0.4619,
+          "chunk_id": "sc-2438a5933b0f5db1::c0067",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 54977,
+          "offset_end": 56040,
+          "text": "the contractor fails to deliver the stores within the stipulated time, appellant will be entitled to recover from the contractor, as agreed, liquidated damages equivalent to 1% of the contract price of the whole unit per week for such delay. Such recovery of liquidated damage could be at the most up to 10% of the contr"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 17,
+          "reranker_score": 0.4414,
+          "chunk_id": "sc-2438a5933b0f5db1::c0115",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 93694,
+          "offset_end": 94736,
+          "text": "to say, if it is contrary to:- (a) fundamental policy of Indian law; (b) the interest of India; or (c) justice or morality, or (d) if it is patently illegal.\n\n(4) It could be challenged:- (a) as provided under Section 13(5); and (b) Section 16(6) of the Act. B. (1) The impugned award requires to be set aside mainly on "
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 1,
+          "reranker_score": 0.3943,
+          "chunk_id": "sc-2438a5933b0f5db1::c0107",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 87188,
+          "offset_end": 88214,
+          "text": "it is held that such estimate of damages/compensation is unreasonable or is by way of penalty, party who has committed the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act.\n\n(3) Section 74 is to be read along with Section 73 and, therefore, in every case of brea"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 3,
+          "reranker_score": 0.1577,
+          "chunk_id": "sc-26aa2adfaf277f30::c0014",
+          "document_id": "sc-26aa2adfaf277f30",
+          "title": "Maula Bux vs Union Of India (Uoi)",
+          "decision_date": "1969-08-19",
+          "pdf_page": null,
+          "offset_start": 11316,
+          "offset_end": 12349,
+          "text": "and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contr"
+        }
+      ]
+    },
+    "Q04": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.2461,
+          "chunk_id": "sc-efbf193a24e75f12::c0018",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "pdf_page": null,
+          "offset_start": 14769,
+          "offset_end": 15846,
+          "text": "delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11\n\n(iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to est"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 3,
+          "reranker_score": -0.1177,
+          "chunk_id": "sc-efbf193a24e75f12::c0015",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "pdf_page": null,
+          "offset_start": 12219,
+          "offset_end": 13297,
+          "text": "no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in pa"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": -0.2054,
+          "chunk_id": "sc-efbf193a24e75f12::c0017",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "pdf_page": null,
+          "offset_start": 13883,
+          "offset_end": 15000,
+          "text": "voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obvious"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 6,
+          "reranker_score": -0.2216,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "pdf_page": null,
+          "offset_start": 48804,
+          "offset_end": 49910,
+          "text": "considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference "
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 4,
+          "reranker_score": -0.4185,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0054",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "pdf_page": null,
+          "offset_start": 45463,
+          "offset_end": 46542,
+          "text": "whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how f"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.7589,
+          "chunk_id": "sc-efbf193a24e75f12::c0018",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "pdf_page": null,
+          "offset_start": 14769,
+          "offset_end": 15846,
+          "text": "delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11\n\n(iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to est"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 2,
+          "reranker_score": 0.3341,
+          "chunk_id": "sc-efbf193a24e75f12::c0017",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "pdf_page": null,
+          "offset_start": 13883,
+          "offset_end": 15000,
+          "text": "voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obvious"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 3,
+          "reranker_score": 0.3228,
+          "chunk_id": "sc-efbf193a24e75f12::c0015",
+          "document_id": "sc-efbf193a24e75f12",
+          "title": "R.L. Kalathia & Co vs State Of Gujarat",
+          "decision_date": "2011-01-14",
+          "pdf_page": null,
+          "offset_start": 12219,
+          "offset_end": 13297,
+          "text": "no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in pa"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 6,
+          "reranker_score": 0.178,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0058",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "pdf_page": null,
+          "offset_start": 48804,
+          "offset_end": 49910,
+          "text": "considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference "
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 12,
+          "reranker_score": -0.0076,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0053",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "pdf_page": null,
+          "offset_start": 44698,
+          "offset_end": 45702,
+          "text": "(3) SCC 76, this Court observed: \"In order to be entitled to ask for a reference under section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlem"
+        }
+      ]
+    },
+    "Q05": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.3002,
+          "chunk_id": "sc-4c4284c9c3e39208::c0009",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 7506,
+          "offset_end": 8487,
+          "text": "was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim m"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 2,
+          "reranker_score": -0.4153,
+          "chunk_id": "sc-4c4284c9c3e39208::c0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 1851,
+          "offset_end": 2857,
+          "text": "S.C.R. 996 relied on.\n\n1.2 In order to be entitled to an order of reference under s. 20, it is necessary that there should be an arbitration agreement and secondly, difference must arise to which this agreement applied. The existence of a dispute is, therefore, essential for appointment of an Arbitrator under s. 8 or a"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 7,
+          "reranker_score": -0.4258,
+          "chunk_id": "sc-4c4284c9c3e39208::c0010",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 8259,
+          "offset_end": 9241,
+          "text": "denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen or not has to be foun"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 5,
+          "reranker_score": -0.4719,
+          "chunk_id": "sc-4c4284c9c3e39208::c0007",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 5927,
+          "offset_end": 6987,
+          "text": "persons have entered into an arbitration agreement before the institution of any suit with respect to the subject-matter of the agreement or any part of it, and where a difference has arisen to which the agreement applies, they or any of them, instead of proceeding under Chapter II, may apply to a court having jurisdic"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 3,
+          "reranker_score": -0.5169,
+          "chunk_id": "sc-d49d61fc4803b680::c0019",
+          "document_id": "sc-d49d61fc4803b680",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "decision_date": "2004-01-05",
+          "pdf_page": null,
+          "offset_start": 15984,
+          "offset_end": 17021,
+          "text": "supplied] The issues are required to be determined having regard to the facts as which arise for consideration whether by reason of the act of the parties the old contract was substituted by a new contract. Only in the event a new contract came into being, the arbitration agreement cannot be invoked. In Damodar Valley "
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.8226,
+          "chunk_id": "sc-4c4284c9c3e39208::c0009",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 7506,
+          "offset_end": 8487,
+          "text": "was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim m"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 7,
+          "reranker_score": -0.009,
+          "chunk_id": "sc-4c4284c9c3e39208::c0010",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 8259,
+          "offset_end": 9241,
+          "text": "denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen or not has to be foun"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": -0.0426,
+          "chunk_id": "sc-4c4284c9c3e39208::c0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 1851,
+          "offset_end": 2857,
+          "text": "S.C.R. 996 relied on.\n\n1.2 In order to be entitled to an order of reference under s. 20, it is necessary that there should be an arbitration agreement and secondly, difference must arise to which this agreement applied. The existence of a dispute is, therefore, essential for appointment of an Arbitrator under s. 8 or a"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 5,
+          "reranker_score": -0.0589,
+          "chunk_id": "sc-4c4284c9c3e39208::c0007",
+          "document_id": "sc-4c4284c9c3e39208",
+          "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+          "decision_date": "1988-03-24",
+          "pdf_page": null,
+          "offset_start": 5927,
+          "offset_end": 6987,
+          "text": "persons have entered into an arbitration agreement before the institution of any suit with respect to the subject-matter of the agreement or any part of it, and where a difference has arisen to which the agreement applies, they or any of them, instead of proceeding under Chapter II, may apply to a court having jurisdic"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 19,
+          "reranker_score": -0.124,
+          "chunk_id": "sc-cda23a965265eca6::c0028",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 23243,
+          "offset_end": 24302,
+          "text": "(supra) have also been cited with approval by this Court in the case of [State of Orissa & Anr. v. Damodar Das] [(1996) 2 SCC 216]. In this case, t his Court considered a clause in the contract which made the decision of the Public Health Engineer, \"final, conclusive and binding in respect of all questions relating to "
+        }
+      ]
+    },
+    "Q06": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.5196,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 48350,
+          "offset_end": 49423,
+          "text": "dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows: 19 (2021) 2 SCC 1.\n\n“148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 9,
+          "reranker_score": 0.4541,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0056",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 47471,
+          "offset_end": 48580,
+          "text": "and hence would not apply even post omission of sub-section (6-A) to Section 11 of the Arbitration Act. Mayavati Trading (P) Ltd. has elaborated upon the object and purposes and history of the amendment to Section 11, with reference to sub-section (6-A) to elucidate that the section, as originally enacted, was facsimil"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 15,
+          "reranker_score": 0.0444,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0027",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 22756,
+          "offset_end": 23865,
+          "text": "reply dated\n\n09.06.2020. The application under Section 11 was filed before the High Court on 24.07.2020 i.e. within the period of 3 years of rejection of the request for appointment of the arbitrator. Discussion on Second issue\n\n19. We will now discuss the second issue which has arisen for consideration i.e. whether th"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 2,
+          "reranker_score": -0.043,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0061",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 51724,
+          "offset_end": 52743,
+          "text": "court may decline to make the reference. However, if\n\nthere is even the slightest doubt, the rule is to refer the disputes to arbitration, otherwise it would encroach upon what is essentially a matter to be determined by the tribunal.\n\n38. Applying the law to the facts of the present case, it is clear that this is a ca"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 18,
+          "reranker_score": -0.3032,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0060",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 50902,
+          "offset_end": 51958,
+          "text": "arbitration as an alternative dispute resolution mechanism.” (emphasis supplied) In paragraph 244.4 it was concluded that: “244.4. The court should refer a matter if the validity of the arbitration agreement cannot be determined on a prima facie basis, as laid down above i.e. “when in doubt, do refer”.\n\n37. The upshot "
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 1.1606,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 48350,
+          "offset_end": 49423,
+          "text": "dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows: 19 (2021) 2 SCC 1.\n\n“148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 9,
+          "reranker_score": 1.1018,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0056",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 47471,
+          "offset_end": 48580,
+          "text": "and hence would not apply even post omission of sub-section (6-A) to Section 11 of the Arbitration Act. Mayavati Trading (P) Ltd. has elaborated upon the object and purposes and history of the amendment to Section 11, with reference to sub-section (6-A) to elucidate that the section, as originally enacted, was facsimil"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 15,
+          "reranker_score": 0.7195,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0027",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 22756,
+          "offset_end": 23865,
+          "text": "reply dated\n\n09.06.2020. The application under Section 11 was filed before the High Court on 24.07.2020 i.e. within the period of 3 years of rejection of the request for appointment of the arbitrator. Discussion on Second issue\n\n19. We will now discuss the second issue which has arisen for consideration i.e. whether th"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 2,
+          "reranker_score": 0.5216,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0061",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 51724,
+          "offset_end": 52743,
+          "text": "court may decline to make the reference. However, if\n\nthere is even the slightest doubt, the rule is to refer the disputes to arbitration, otherwise it would encroach upon what is essentially a matter to be determined by the tribunal.\n\n38. Applying the law to the facts of the present case, it is clear that this is a ca"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 18,
+          "reranker_score": 0.1447,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0060",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 50902,
+          "offset_end": 51958,
+          "text": "arbitration as an alternative dispute resolution mechanism.” (emphasis supplied) In paragraph 244.4 it was concluded that: “244.4. The court should refer a matter if the validity of the arbitration agreement cannot be determined on a prima facie basis, as laid down above i.e. “when in doubt, do refer”.\n\n37. The upshot "
+        }
+      ]
+    },
+    "Q07": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 6,
+          "reranker_score": -0.1885,
+          "chunk_id": "sc-8fcec41b4f558d04::c0001",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 852,
+          "offset_end": 1903,
+          "text": "within the purview of S. 56 of the Indian Contract Act.. The view that s. 56 applies only to cases of physical impossibility and that where this section is not applicable recourse can be had to the principles of English law on the subject of frustration is not correct. English cases can have only a persuasive value, an"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 3,
+          "reranker_score": -0.3185,
+          "chunk_id": "sc-8fcec41b4f558d04::c0024",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 19545,
+          "offset_end": 20539,
+          "text": "A.C. 154 at 168.\n\n(3) I.L.R. 1949 Nag. 718.\n\n(4) [1952] S.C.R. 36 at 52. Ali J., in speaking about frustration, observed in his judgment as follows: \"It seems necessary for us to emphasise that so far as the courts in this country are concerned, they must loot primarily to the law as embodied in sections 32 and 56 of t"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": -0.4351,
+          "chunk_id": "sc-8fcec41b4f558d04::c0034",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 27458,
+          "offset_end": 28492,
+          "text": "deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense. It must be borne in mind, however, that section 56 lays down a rule of positive law and d"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 16,
+          "reranker_score": -0.6307,
+          "chunk_id": "sc-8fcec41b4f558d04::c0033",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 26672,
+          "offset_end": 27681,
+          "text": "way in which the law was stated by Denning L.J. It was held that there was no change in the law as a result of which the courts could exercise a wider power in this regard than they used to do previously. \"The principle remains the same\", thus observed his Lordship. \"Particular applications of it may greatly vary and t"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 14,
+          "reranker_score": -0.655,
+          "chunk_id": "sc-8fcec41b4f558d04::c0000",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 0,
+          "offset_end": 1071,
+          "text": "PETITIONER: SATYABRATA GHOSE Vs.\n\nRESPONDENT: MUGNEERAM BANGUR & CO., AND ANOTHER\n\nDATE OF JUDGMENT: 16/11/1953\n\nBENCH: MUKHERJEA, B.K.\n\nBENCH: MUKHERJEA, B.K. BOSE, VIVIAN BHAGWATI, NATWARLAL H.\n\nCITATION: 1954 AIR 44 1954 SCR 310\n\nCITATOR INFO: R 1958 SC 328 (25) RF 1959 SC 135 (20) R 1965 SC1523 (1) R 1968 SC1024 (8"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 6,
+          "reranker_score": 0.3446,
+          "chunk_id": "sc-8fcec41b4f558d04::c0001",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 852,
+          "offset_end": 1903,
+          "text": "within the purview of S. 56 of the Indian Contract Act.. The view that s. 56 applies only to cases of physical impossibility and that where this section is not applicable recourse can be had to the principles of English law on the subject of frustration is not correct. English cases can have only a persuasive value, an"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 3,
+          "reranker_score": 0.2417,
+          "chunk_id": "sc-8fcec41b4f558d04::c0024",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 19545,
+          "offset_end": 20539,
+          "text": "A.C. 154 at 168.\n\n(3) I.L.R. 1949 Nag. 718.\n\n(4) [1952] S.C.R. 36 at 52. Ali J., in speaking about frustration, observed in his judgment as follows: \"It seems necessary for us to emphasise that so far as the courts in this country are concerned, they must loot primarily to the law as embodied in sections 32 and 56 of t"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 16,
+          "reranker_score": 0.0626,
+          "chunk_id": "sc-8fcec41b4f558d04::c0033",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 26672,
+          "offset_end": 27681,
+          "text": "way in which the law was stated by Denning L.J. It was held that there was no change in the law as a result of which the courts could exercise a wider power in this regard than they used to do previously. \"The principle remains the same\", thus observed his Lordship. \"Particular applications of it may greatly vary and t"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 2,
+          "reranker_score": 0.0334,
+          "chunk_id": "sc-8fcec41b4f558d04::c0034",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 27458,
+          "offset_end": 28492,
+          "text": "deciding cases in India the only doctrine that we have to go by is that of supervening impossibility or illegality as laid down in section 56 of the Contract Act taking the word \"Impossible\" in its practical and not literal sense. It must be borne in mind, however, that section 56 lays down a rule of positive law and d"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 14,
+          "reranker_score": -0.065,
+          "chunk_id": "sc-8fcec41b4f558d04::c0000",
+          "document_id": "sc-8fcec41b4f558d04",
+          "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+          "decision_date": "1953-11-16",
+          "pdf_page": null,
+          "offset_start": 0,
+          "offset_end": 1071,
+          "text": "PETITIONER: SATYABRATA GHOSE Vs.\n\nRESPONDENT: MUGNEERAM BANGUR & CO., AND ANOTHER\n\nDATE OF JUDGMENT: 16/11/1953\n\nBENCH: MUKHERJEA, B.K.\n\nBENCH: MUKHERJEA, B.K. BOSE, VIVIAN BHAGWATI, NATWARLAL H.\n\nCITATION: 1954 AIR 44 1954 SCR 310\n\nCITATOR INFO: R 1958 SC 328 (25) RF 1959 SC 135 (20) R 1965 SC1523 (1) R 1968 SC1024 (8"
+        }
+      ]
+    },
+    "Q08": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": -0.0787,
+          "chunk_id": "sc-cda23a965265eca6::c0018",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 14891,
+          "offset_end": 16030,
+          "text": "time when a reference is made to the tribunal. The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is cons"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 2,
+          "reranker_score": -0.7177,
+          "chunk_id": "sc-cda23a965265eca6::c0020",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 16615,
+          "offset_end": 17700,
+          "text": "still being relied on. It is unsatisfactory because some parties to contract deliberately chose expert determination for dispute resolution. The next guideline is the judicial function of an arbitral tribunal as opposed to the expertise of the expert' An arbitral tribunal arrives at its decision on the evidence and sub"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 4,
+          "reranker_score": -0.7332,
+          "chunk_id": "sc-cda23a965265eca6::c0036",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 29749,
+          "offset_end": 30801,
+          "text": "the Memorandum of Understanding or the firm entrusted with the responsibility of splitting some of the companies may require some clarifications or may find difficulties in doing the work. They can also escort to Clause 9. Looking to the scheme of the Memorandum of Understanding and the purpose behind Clauses 9, the le"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 5,
+          "reranker_score": -0.801,
+          "chunk_id": "sc-cda23a965265eca6::c0052",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 42376,
+          "offset_end": 43456,
+          "text": "the process of court since it amounted to litigating the same issue in a different forum through different proceedings. The perception of the Learned Judge may be substantially correct throughout entirely so. Undoubtedly, if the plaint in the suit is viewed as challenging only the arbitration award, a suit to challenge"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 3,
+          "reranker_score": -0.8526,
+          "chunk_id": "sc-cda23a965265eca6::c0016",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 13205,
+          "offset_end": 14294,
+          "text": "whose decisions are intended to affect the private rights of two parties inter see, but not in a manner which creates a legally enforceable remedy (for example, conciliation tribunals of local religious communities, or persons privately appointed to act as mediators between two disputing persons or groups). Mustill and"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 1,
+          "reranker_score": 0.3959,
+          "chunk_id": "sc-cda23a965265eca6::c0018",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 14891,
+          "offset_end": 16030,
+          "text": "time when a reference is made to the tribunal. The other factors which are relevant include, whether the agreement contemplates that the tribunal will receive evidence from both sides and hear their contentions or at least give the parties an opportunity to put them forward; Whether the wording of the agreement is cons"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 4,
+          "reranker_score": -0.2613,
+          "chunk_id": "sc-cda23a965265eca6::c0036",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 29749,
+          "offset_end": 30801,
+          "text": "the Memorandum of Understanding or the firm entrusted with the responsibility of splitting some of the companies may require some clarifications or may find difficulties in doing the work. They can also escort to Clause 9. Looking to the scheme of the Memorandum of Understanding and the purpose behind Clauses 9, the le"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": -0.3444,
+          "chunk_id": "sc-cda23a965265eca6::c0020",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 16615,
+          "offset_end": 17700,
+          "text": "still being relied on. It is unsatisfactory because some parties to contract deliberately chose expert determination for dispute resolution. The next guideline is the judicial function of an arbitral tribunal as opposed to the expertise of the expert' An arbitral tribunal arrives at its decision on the evidence and sub"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 3,
+          "reranker_score": -0.4456,
+          "chunk_id": "sc-cda23a965265eca6::c0016",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 13205,
+          "offset_end": 14294,
+          "text": "whose decisions are intended to affect the private rights of two parties inter see, but not in a manner which creates a legally enforceable remedy (for example, conciliation tribunals of local religious communities, or persons privately appointed to act as mediators between two disputing persons or groups). Mustill and"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 5,
+          "reranker_score": -0.449,
+          "chunk_id": "sc-cda23a965265eca6::c0052",
+          "document_id": "sc-cda23a965265eca6",
+          "title": "K.K. Modi vs K.N. Modi & Ors",
+          "decision_date": "1998-02-04",
+          "pdf_page": null,
+          "offset_start": 42376,
+          "offset_end": 43456,
+          "text": "the process of court since it amounted to litigating the same issue in a different forum through different proceedings. The perception of the Learned Judge may be substantially correct throughout entirely so. Undoubtedly, if the plaint in the suit is viewed as challenging only the arbitration award, a suit to challenge"
+        }
+      ]
+    },
+    "Q09": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 3,
+          "reranker_score": -0.7201,
+          "chunk_id": "statute-contract-extract::c0015",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 11352,
+          "offset_end": 12335,
+          "text": "way of deposit, one-half of his passage-money. The ship does not sail on the first of January, and B, after being \nin consequence detained in Calcutta for some time and thereby put to some expense, proceeds to Sydney in another vessel, and, \nin consequence, arriving too late in Sydney, loses a sum of money. A is liable"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 4,
+          "reranker_score": -0.849,
+          "chunk_id": "statute-contract-extract::c0017",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 12954,
+          "offset_end": 13999,
+          "text": "he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A co"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 2,
+          "reranker_score": -0.8555,
+          "chunk_id": "statute-contract-extract::c0016",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 12117,
+          "offset_end": 13204,
+          "text": "be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 8,
+          "reranker_score": -0.9003,
+          "chunk_id": "statute-contract-extract::c0018",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 13743,
+          "offset_end": 14759,
+          "text": "gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his \nrecognizance. He is liable to pay the whole penalty. \n                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, f"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 1,
+          "reranker_score": -0.9376,
+          "chunk_id": "statute-contract-extract::c0002",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 29,
+          "offset_start": 1585,
+          "offset_end": 2625,
+          "text": "fact, pays 100 rupees over \nagain to C. C is bound to repay the amount to B. \n(b)A railway company refuses to deliver up certain goods to the consignee, except upon the payment of an illegal charge for \ncarriage. The consignee pays the sum charged in order to obtain the goods. He is entitled to recover so much of the c"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 3,
+          "reranker_score": -0.3534,
+          "chunk_id": "statute-contract-extract::c0015",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 11352,
+          "offset_end": 12335,
+          "text": "way of deposit, one-half of his passage-money. The ship does not sail on the first of January, and B, after being \nin consequence detained in Calcutta for some time and thereby put to some expense, proceeds to Sydney in another vessel, and, \nin consequence, arriving too late in Sydney, loses a sum of money. A is liable"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 8,
+          "reranker_score": -0.5426,
+          "chunk_id": "statute-contract-extract::c0018",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 13743,
+          "offset_end": 14759,
+          "text": "gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his \nrecognizance. He is liable to pay the whole penalty. \n                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, f"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 4,
+          "reranker_score": -0.6021,
+          "chunk_id": "statute-contract-extract::c0017",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 12954,
+          "offset_end": 13999,
+          "text": "he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.—A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A co"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 2,
+          "reranker_score": -0.6064,
+          "chunk_id": "statute-contract-extract::c0016",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 31,
+          "offset_start": 12117,
+          "offset_end": 13204,
+          "text": "be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 1,
+          "reranker_score": -0.647,
+          "chunk_id": "statute-contract-extract::c0002",
+          "document_id": "statute-contract-extract",
+          "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+          "decision_date": null,
+          "pdf_page": 29,
+          "offset_start": 1585,
+          "offset_end": 2625,
+          "text": "fact, pays 100 rupees over \nagain to C. C is bound to repay the amount to B. \n(b)A railway company refuses to deliver up certain goods to the consignee, except upon the payment of an illegal charge for \ncarriage. The consignee pays the sum charged in order to obtain the goods. He is entitled to recover so much of the c"
+        }
+      ]
+    },
+    "Q10": {
+      "pointwise_bce": [
+        {
+          "rank": 1,
+          "hybrid_rank": 11,
+          "reranker_score": -0.6472,
+          "chunk_id": "sc-2438a5933b0f5db1::c0110",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 89627,
+          "offset_end": 90707,
+          "text": "authorities from the bills for payment of the cost of material submitted by the contractor. If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 6,
+          "reranker_score": -0.6757,
+          "chunk_id": "sc-d49d61fc4803b680::c0007",
+          "document_id": "sc-d49d61fc4803b680",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "decision_date": "2004-01-05",
+          "pdf_page": null,
+          "offset_start": 6063,
+          "offset_end": 7120,
+          "text": "of an arbitrator in terms of the contract conditions.\n\n6.0 Submitted to appoint arbitrator/s for the four contract packages at para 1.0 above, please.\" The appellant thereafter by its letter dated 13th February, 1992 replied thereto stating: \"My client acting upon the notice, though defective, takes it that all your cl"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 5,
+          "reranker_score": -0.76,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0072",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "pdf_page": null,
+          "offset_start": 60725,
+          "offset_end": 61848,
+          "text": "are drawn up and signed by both the parties and attested by the Conciliator or the members of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held f"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 4,
+          "reranker_score": -0.7979,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0035",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 29337,
+          "offset_end": 30405,
+          "text": "without objection; (iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is “excepted” or excluded from arbitration); merits of the claims involved.\n\n2"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 8,
+          "reranker_score": -0.8528,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 48350,
+          "offset_end": 49423,
+          "text": "dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows: 19 (2021) 2 SCC 1.\n\n“148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act"
+        }
+      ],
+      "pairwise_ranknet": [
+        {
+          "rank": 1,
+          "hybrid_rank": 6,
+          "reranker_score": -0.2319,
+          "chunk_id": "sc-d49d61fc4803b680::c0007",
+          "document_id": "sc-d49d61fc4803b680",
+          "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ...",
+          "decision_date": "2004-01-05",
+          "pdf_page": null,
+          "offset_start": 6063,
+          "offset_end": 7120,
+          "text": "of an arbitrator in terms of the contract conditions.\n\n6.0 Submitted to appoint arbitrator/s for the four contract packages at para 1.0 above, please.\" The appellant thereafter by its letter dated 13th February, 1992 replied thereto stating: \"My client acting upon the notice, though defective, takes it that all your cl"
+        },
+        {
+          "rank": 2,
+          "hybrid_rank": 11,
+          "reranker_score": -0.329,
+          "chunk_id": "sc-2438a5933b0f5db1::c0110",
+          "document_id": "sc-2438a5933b0f5db1",
+          "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+          "decision_date": "2003-04-17",
+          "pdf_page": null,
+          "offset_start": 89627,
+          "offset_end": 90707,
+          "text": "authorities from the bills for payment of the cost of material submitted by the contractor. If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a"
+        },
+        {
+          "rank": 3,
+          "hybrid_rank": 5,
+          "reranker_score": -0.3968,
+          "chunk_id": "sc-ab2a746e4d3deaf9::c0072",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+          "decision_date": "2008-09-18",
+          "pdf_page": null,
+          "offset_start": 60725,
+          "offset_end": 61848,
+          "text": "are drawn up and signed by both the parties and attested by the Conciliator or the members of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held f"
+        },
+        {
+          "rank": 4,
+          "hybrid_rank": 4,
+          "reranker_score": -0.4998,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0035",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 29337,
+          "offset_end": 30405,
+          "text": "without objection; (iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is “excepted” or excluded from arbitration); merits of the claims involved.\n\n2"
+        },
+        {
+          "rank": 5,
+          "hybrid_rank": 8,
+          "reranker_score": -0.5438,
+          "chunk_id": "sc-abaf0e20b5b849c1::c0057",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+          "decision_date": "2021-03-10",
+          "pdf_page": null,
+          "offset_start": 48350,
+          "offset_end": 49423,
+          "text": "dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows: 19 (2021) 2 SCC 1.\n\n“148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act"
+        }
+      ]
+    }
+  },
+  "frozen_model_weights": {
+    "pointwise_bce": {
+      "l2_reg": 1.0,
+      "weights": {
+        "dense_cosine": 0.1331,
+        "lexical_recall": 0.1473,
+        "lexical_precision": 0.1272,
+        "tf_density": 0.1132,
+        "bigram_recall": 0.0784,
+        "first_hit_position": -0.0253,
+        "section_number_match": 0.0965,
+        "holding_cue_density": 0.0066,
+        "bm25_log_norm": 0.1723,
+        "dense_x_lexical": 0.1543
+      },
+      "final_train_loss": 0.52736
+    },
+    "pairwise_ranknet": {
+      "l2_reg": 1.0,
+      "weights": {
+        "dense_cosine": 0.1415,
+        "lexical_recall": 0.1872,
+        "lexical_precision": 0.1656,
+        "tf_density": 0.1174,
+        "bigram_recall": 0.1222,
+        "first_hit_position": -0.0691,
+        "section_number_match": 0.1356,
+        "holding_cue_density": -0.0145,
+        "bm25_log_norm": 0.1853,
+        "dense_x_lexical": 0.1774
+      },
+      "final_train_loss": 0.36723
+    }
+  },
+  "limitation": "Trained on 80 checked pairs from 16 non-Contract-Act train families (to prevent leakage). Small N means weights strongly rely on general signals (dense cosine, lexical overlap, bigram match, section match); performance on nuanced statutory exceptions may remain bounded."
+}

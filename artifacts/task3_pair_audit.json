@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "total_rows": 80,
+  "unique_rows": 80,
+  "duplicate_rows": 0,
+  "distinct_questions": 16,
+  "distinct_question_case_families": 16,
+  "question_case_families": [
+    "family-04bc7115a5805daf",
+    "family-1af65b5a2ce293cd",
+    "family-24c10e53ca5af7af",
+    "family-33e1f2303dc90777",
+    "family-4e655fc38bcb1296",
+    "family-6a7c5d0ffbdcff3e",
+    "family-6e808f497e685df6",
+    "family-8d7e404719b57e7b",
+    "family-944b723c7f066c92",
+    "family-9ff5358b456ee369",
+    "family-a064b5f73baa7c54",
+    "family-c571e9f6cbbf53eb",
+    "family-de380d5fffdebb98",
+    "family-e448b4f5f71ca7a0",
+    "family-efe5bbcaad291d87",
+    "family-fe145dcb4ba94819"
+  ],
+  "label_counts": {
+    "1": 32,
+    "0": 48
+  },
+  "violations": [],
+  "train_rows": 60,
+  "val_rows": 20,
+  "train_questions": 12,
+  "val_questions": 4,
+  "train_case_families": [
+    "family-04bc7115a5805daf",
+    "family-1af65b5a2ce293cd",
+    "family-24c10e53ca5af7af",
+    "family-4e655fc38bcb1296",
+    "family-6a7c5d0ffbdcff3e",
+    "family-6e808f497e685df6",
+    "family-8d7e404719b57e7b",
+    "family-944b723c7f066c92",
+    "family-9ff5358b456ee369",
+    "family-c571e9f6cbbf53eb",
+    "family-e448b4f5f71ca7a0",
+    "family-fe145dcb4ba94819"
+  ],
+  "val_case_families": [
+    "family-33e1f2303dc90777",
+    "family-a064b5f73baa7c54",
+    "family-de380d5fffdebb98",
+    "family-efe5bbcaad291d87"
+  ],
+  "checking_method": "All 16 originating case families and 80 exact verbatim corpus chunks were verified against splits.jsonl (train only), public retrieval_reference_passages.jsonl (0 >=3 8-gram overlaps), and retrieval_queries.jsonl (no duplicate questions). Each positive contains the holding keywords for the asked issue; each hard negative is a top BM25 hit from a separate train dispute."
+}
